@@ -22,6 +22,7 @@ We will provide you by email with the link and password to the Zoom channel in w
 * Markdown tutorial (video)
 * HTML tutorial (video)
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+* [W3Schools HTML tutorial](https://www.w3schools.com/html/)
 
 #### Annotation and Recogito
 
