@@ -13,3 +13,17 @@ Thank you for registering for the Text Encoding for Ancient and Modern Literatur
 In preparation for the first session on Tuesday, please download and install the Atom text editor (https://atom.io/) in the version appropriate to your operating system, and then install the 'Markdown Preview Enhanced' package (by clicking on Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box). For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
 
 We will provide you by email with the link and password to the Zoom channel in which the sessions will take place. You will also be provided with some online tutorials (video or text) to view after the first session, some optional readings, and details of an exercise to complete before the Friday session. For the feedback and discussion, we will use an online discussion forum, to which you will all be invited. You may unsubscribe from the forum at the end of the workshop or at any time.
+
+### Videos and Tutorials
+
+#### Markdown and HTML
+
+* Introduction to markup and text encoding (video) (slides)
+* Markdown tutorial (video)
+* HTML tutorial (video)
+* [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+
+#### Annotation and Recogito
+
+* [Recogito video tutorial from Sunoikisis Digital Classics](https://youtu.be/Jmy64_CeZwI?t=3369) (start at 56:00 for c.25 minutes)
+* [Recogito tutorial from Pelagios](https://github.com/pelagios/pelagios.github.io/wiki)
