@@ -19,7 +19,7 @@ We will provide you by email with the link and password to the Zoom channel in w
 #### Markdown and HTML
 
 * Introduction to markup and text encoding 
-  - Download the [slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-markup20.pdf).
+  - Download the [slideshow](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-markup20.pdf).
   - Video, Part I: What is Markup, and a Brief History.
 * Markdown tutorial
   - Video, Part II: A Markdown Primer, and Available Tools.
