@@ -20,12 +20,12 @@ We will provide you by email with the link and password to the Zoom channel in w
 
 * Introduction to markup and text encoding 
   - Download the [slideshow](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-markup20.pdf).
-  - [Video, Part I: What is Markup, and a Brief History.](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee7fd244-ee40-4c98-ac31-abcd0145a3ea)
+  - [Video: What is Markup, and a Brief History.](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee7fd244-ee40-4c98-ac31-abcd0145a3ea)
 
 * Markdown tutorial
-  - [Video, Part II: A Markdown Primer, and Available Tools.](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cdb4e181-25e5-43d6-a839-abcd014e744c)
+  - [Video: A Markdown Primer, and Available Tools.](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cdb4e181-25e5-43d6-a839-abcd014e744c)
 * HTML tutorial
-  - [Video.](https://vimeo.com/424811389)
+  - [Video: HTML as Markup.](https://vimeo.com/424811389)
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [W3Schools HTML tutorial](https://www.w3schools.com/html/)
 
