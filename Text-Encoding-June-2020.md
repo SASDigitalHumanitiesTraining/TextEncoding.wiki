@@ -10,7 +10,14 @@ Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge, Naomi Wells
 
 Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over three separate short meetings at 3pm (UK time), on Tuesday and Friday next week and the following Monday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
-In preparation for the first session on Tuesday, please download and install the Atom text editor (https://atom.io/) in the version appropriate to your operating system, and then install the 'Markdown Preview Enhanced' package (by clicking on Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box). For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
+In preparation for the first session on Tuesday, please download and install the Atom text editor (https://atom.io/) in the version appropriate to your operating system, and then install the 'Markdown Preview Enhanced' package. 
+
+- Mac: click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
+ 
+- Windows: click on File > Settings > +Install and type 'markdown-preview-enhanced' in the Search packages box
+
+
+For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
 
 We will provide you by email with the link and password to the Zoom channel in which the sessions will take place. You will also be provided with some online tutorials (video or text) to view after the first session, some optional readings, and details of an exercise to complete before the Friday session. For the feedback and discussion, we will use an online discussion forum, to which you will all be invited. You may unsubscribe from the forum at the end of the workshop or at any time.
 
