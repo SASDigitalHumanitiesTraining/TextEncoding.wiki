@@ -23,7 +23,7 @@ We will provide you by email with the link and password to the Zoom channel in w
   - [Video, Part I: What is Markup, and a Brief History.](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee7fd244-ee40-4c98-ac31-abcd0145a3ea)
 
 * Markdown tutorial
-  - Video, Part II: A Markdown Primer, and Available Tools.
+  - [Video, Part II: A Markdown Primer, and Available Tools.](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cdb4e181-25e5-43d6-a839-abcd014e744c)
 * HTML tutorial
   - [Video.](https://vimeo.com/424811389)
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
