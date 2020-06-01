@@ -25,7 +25,7 @@ We will provide you by email with the link and password to the Zoom channel in w
 * Markdown tutorial
   - Video, Part II: A Markdown Primer, and Available Tools.
 * HTML tutorial
-  - Video (TBD)
+  - [Video.](https://vimeo.com/424811389)
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [W3Schools HTML tutorial](https://www.w3schools.com/html/)
 
