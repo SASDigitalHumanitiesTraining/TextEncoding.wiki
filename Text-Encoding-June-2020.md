@@ -30,7 +30,7 @@ We will provide you by email with the link and password to the Zoom channel in w
   - Download the [slideshow](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-markup20.pdf).
 * Markdown tutorial
   - [Video: A Markdown Primer, and Available Tools](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cdb4e181-25e5-43d6-a839-abcd014e744c).
-  - [*Optional* Video: Live Markdown Demo](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=eb6c2f57-b3e3-4bb6-af82-abce00d02cb8).
+  - **Optional** [Video: Live Markdown Demo](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=eb6c2f57-b3e3-4bb6-af82-abce00d02cb8).
 * HTML tutorial
   - [Video: HTML as Markup](https://vimeo.com/424811389).
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
