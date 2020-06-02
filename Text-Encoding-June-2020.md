@@ -16,14 +16,13 @@ In preparation for the first session on Tuesday, please download and install the
  
 - Windows: click on File > Settings > +Install and type 'markdown-preview-enhanced' in the Search packages box
 
-
 For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
 
 We will provide you by email with the link and password to the Zoom channel in which the sessions will take place. You will also be provided with some online tutorials (video or text) to view after the first session, some optional readings, and details of an exercise to complete before the Friday session. For the feedback and discussion, we will use an online discussion forum, to which you will all be invited. You may unsubscribe from the forum at the end of the workshop or at any time.
 
-### Videos and Tutorials
+### Session 1: Markdown and HTML
 
-#### Markdown and HTML
+#### Videos and Tutorials
 
 * Introduction to markup and text encoding
   - [Video: What is Markup, and a Brief History](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee7fd244-ee40-4c98-ac31-abcd0145a3ea).
@@ -36,7 +35,7 @@ We will provide you by email with the link and password to the Zoom channel in w
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [W3Schools HTML tutorial](https://www.w3schools.com/html/)
 
-#### Exercise 1
+#### Exercise
 
 1. Download the page of Alexander Pope's *Dunciad* [here](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/dunciad_pg.png).
 2. Confer with your partner on the document--discuss some of the challenges, what you would like to represent, and how.
@@ -44,16 +43,9 @@ We will provide you by email with the link and password to the Zoom channel in w
 4. Preview the encoded page in the Atom text editor.
 5. Open the html rendering of the file in Atom.
 
-#### Annotation and Recogito
-
-* [Recogito video tutorial from Sunoikisis Digital Classics](https://youtu.be/Jmy64_CeZwI?t=3369) (start at 56:00 for c.25 minutes)
-* [Recogito tutorial from Pelagios](https://github.com/pelagios/pelagios.github.io/wiki)
-
-### Discussion questions
+#### Discussion questions
 
 Using the Google forum to which you have all been invited, please discuss the following questions with the other participants and instructors. You may use the forum as a web interface, or set up your account as an email list, either works fine.
-
-#### Session 1: Markup
 
 1. Is Markdown or HTML better suited to encoding this example? (Is there any difference?)
 1. What might we want to be able to encode in this text that Markdown/HTML doesn’t allow?
@@ -61,6 +53,17 @@ Using the Google forum to which you have all been invited, please discuss the fo
 1. Do you think you have to sacrifice display for semantics? (Or vice versa?)
 1. Who is the imagined audience of your web page? Does that affect the decisions you made?
 
-#### Session 2: Annotation
+### Session 2: Annotation
+
+#### Videos and Tutorials
+
+* [Recogito video tutorial from Sunoikisis Digital Classics](https://youtu.be/Jmy64_CeZwI?t=3369) (start at 56:00 for c.25 minutes)
+* [Recogito tutorial from Pelagios](https://github.com/pelagios/pelagios.github.io/wiki)
+
+#### Exercise
+
+1. tba
+
+#### Discussion questions
 
 1. Questions tba
