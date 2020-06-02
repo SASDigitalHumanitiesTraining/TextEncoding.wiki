@@ -36,12 +36,12 @@ We will provide you by email with the link and password to the Zoom channel in w
 * [Markdown cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [W3Schools HTML tutorial](https://www.w3schools.com/html/)
 
-### Exercise
+#### Exercise 1
 
 1. Download the page of Alexander Pope's *Dunciad* [here](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/dunciad_pg.png).
 2. Encode the page in Markdown in the Atom text editor. (Hint: start with transcription and basic text structure first.)
 3. Preview the encoded page in the Atom text editor.
-4. 
+4. Open the html rendering of the file in Atom.
 
 #### Annotation and Recogito
 
