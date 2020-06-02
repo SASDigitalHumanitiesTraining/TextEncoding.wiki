@@ -40,3 +40,19 @@ We will provide you by email with the link and password to the Zoom channel in w
 
 * [Recogito video tutorial from Sunoikisis Digital Classics](https://youtu.be/Jmy64_CeZwI?t=3369) (start at 56:00 for c.25 minutes)
 * [Recogito tutorial from Pelagios](https://github.com/pelagios/pelagios.github.io/wiki)
+
+### Discussion questions
+
+Using the Google forum to which you have all been invited, please discuss the following questions with the other participants and instructors. You may use the forum as a web interface, or set up your account as an email list, either works fine.
+
+#### Session 1: Markup
+
+1. Is Markdown or HTML better suited to encoding this example? (Is there any difference?)
+1. What might we want to be able to encode in this text that Markdown/HTML doesn’t allow?
+1. What features might you want to add that are only possible in the digital medium?
+1. Do you think you have to sacrifice display for semantics? (Or vice versa?)
+1. Who is the imagined audience of your web page? Does that affect the decisions you made?
+
+#### Session 2: Annotation
+
+1. Questions tba
