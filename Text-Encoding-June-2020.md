@@ -39,9 +39,10 @@ We will provide you by email with the link and password to the Zoom channel in w
 #### Exercise 1
 
 1. Download the page of Alexander Pope's *Dunciad* [here](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/dunciad_pg.png).
-2. Encode the page in Markdown in the Atom text editor. (Hint: start with transcription and basic text structure first.)
-3. Preview the encoded page in the Atom text editor.
-4. Open the html rendering of the file in Atom.
+2. Confer with your partner on the document--discuss some of the challenges, what you would like to represent, and how.
+3. Either individually or in consultation with your partner, encode the page in Markdown in the Atom text editor. (Hint: start with transcription and basic text structure first.)
+4. Preview the encoded page in the Atom text editor.
+5. Open the html rendering of the file in Atom.
 
 #### Annotation and Recogito
 
