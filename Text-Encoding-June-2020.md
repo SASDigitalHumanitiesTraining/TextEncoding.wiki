@@ -10,11 +10,13 @@ Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge, Naomi Wells
 
 Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over three separate short meetings at 3pm (UK time), on Tuesday and Friday next week and the following Monday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
-In preparation for the first session on Tuesday, please download and install the Atom text editor (https://atom.io/) in the version appropriate to your operating system, and then install the 'Markdown Preview Enhanced' package. 
+In preparation for the first session on Tuesday, please install a text editor:  
 
-- Mac: click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
+- Mac users: download and install the Atom text editor (https://atom.io/). Then click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
  
-- Windows: click on File > Settings > +Install and type 'markdown-preview-enhanced' in the Search packages box
+- Windows: download and install Visual Studio Code (https://code.visualstudio.com/Download).
+
+Alternatively, you can use the web-based Markdown editing app, Dillinger (https://dillinger.io/).
 
 For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
 
