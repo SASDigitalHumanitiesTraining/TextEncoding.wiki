@@ -1,5 +1,7 @@
 ## Data visualisation for Ancient and Modern History, Languages and Literature
 
+<img alt="Data visualisation" src="https://symphony-live-new2.s3.amazonaws.com/CPnU9ajS2mlHRMabCShcmKQfdwUeu9lkfxZLbRLngihZwyy93izPpDoXX7ysub86/visualization.png" width="300" align="right"/>
+
 Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge, Naomi Wells
 
 * This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of text and data visualisation tools and methods. We will work hands-on with online resources such as [Voyant Tools](https://voyant-tools.org/), [Tableau Public](https://public.tableau.com/s/), and [Raw Graphs](https://rawgraphs.io/), and discuss some of the issues and implications of visualisation in academic work and media more broadly. This event is targeted to research students and early career researchers, but all are welcome; booking is essential. Please commit to attending all three sessions. The workshop will involve sessions at 2-3pm on Wednesday June 10, Thursday June 11, and Thursday June 18, with individual and group work to be carried out in between.
