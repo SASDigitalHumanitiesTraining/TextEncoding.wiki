@@ -64,7 +64,14 @@ Using the Google forum to which you have all been invited, please discuss the fo
 
 #### Exercise
 
-1. tba
+1. We have prepared three texts, and assigned one to each group. Discuss with your group in advance how you are going to approach annotation.
+   1. Group 1: Anabasis RAW
+   1. Group 2: Anabasis NER
+   1. Group 3: Al-Idrisi’s _Tabula Rogeriana_
+1. Please annotate as many places and placenames as you can, and try to georesolve them with reference to an appropriate gazetteer.
+1. Think about some other feature you would like to annotate, free-form, using some combination of tags, keywords, or URIs in the Recogito pop-up. What information are you adding? What are you losing?
+1. Look at the internal map visualisation. Do you see any problems? Anything you can fix?
+1. Export your annotations in .CSV and open in Excel/Spreadsheets. What information is in this file? Is there anything you cannot identify? What is not in there?
 
 #### Discussion questions
 
