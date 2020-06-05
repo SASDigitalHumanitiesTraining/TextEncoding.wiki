@@ -75,4 +75,9 @@ Using the Google forum to which you have all been invited, please discuss the fo
 
 #### Discussion questions
 
-1. Questions tba
+1. Did you find the simplicity of the tags-free interface in Recogito contrasted with the transparency of adding Markdown tags directly in text?
+1. What do you want to do with the annotations? In what format? For what audience? How does that change the decisions you made about what/how to annotate?
+1. Did you learn anything from visualising the data—either the process or the result—that you would not have learned from studying the original document in a conventional way?
+1. A different person will annotate these documents differently, perhaps because of different interests, knowledge of context, or approach to annotation. Does that matter?
+1. How much did the automated NER help/hinder the process of annotating your text?
+1. Were there things you wanted to annotate that Recogito did not enable?
