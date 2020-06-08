@@ -84,3 +84,4 @@ Using the Google forum to which you have all been invited, please discuss the fo
 
 ### Session 3: Further resources
 * [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
+* Free online lesson on using XSLT to transform XML, including a brief intro to XML and advice on software: https://programminghistorian.org/en/lessons/transforming-xml-with-xsl
