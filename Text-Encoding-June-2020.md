@@ -81,3 +81,6 @@ Using the Google forum to which you have all been invited, please discuss the fo
 1. A different person will annotate these documents differently, perhaps because of different interests, knowledge of context, or approach to annotation. Does that matter?
 1. How much did the automated NER help/hinder the process of annotating your text?
 1. Were there things you wanted to annotate that Recogito did not enable?
+
+### Session 3: Further resources
+* [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
