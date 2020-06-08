@@ -66,7 +66,7 @@ Using the Google forum to which you have all been invited, please discuss the fo
 
 1. We have prepared three texts, and assigned one to each group. Discuss with your group in advance how you are going to approach annotation.
    1. Group 1: [Anabasis RAW](https://recogito.pelagios.org/document/key3eeagsuifzk)
-   1. Group 2: [Anabasis NER](https://recogito.pelagios.org/document/q4cetdiiuzi163)
+   1. Group 2: [Anabasis NER](https://recogito.pelagios.org/document/q4cetdiiuzi163)<br/>[Googlemap superimposing the two Anabasis versions as layers](https://www.google.com/maps/d/drive?state=%7B%22ids%22%3A%5B%22146tPBCaP5e-Mq8W1tKFD7LK-u2S1-g6P%22%5D%2C%22action%22%3A%22open%22%2C%22userId%22%3A%22100585781625701962041%22%7D)
    1. Group 3: [Al-Idrisi’s _Tabula Rogeriana_](https://recogito.pelagios.org/document/xzkzixornlhtds)
 1. Please annotate as many places and placenames as you can, and try to georesolve them with reference to an appropriate gazetteer.
 1. Think about some other feature you would like to annotate, free-form, using some combination of tags, keywords, or URIs in the Recogito pop-up. What information are you adding? What are you losing?
