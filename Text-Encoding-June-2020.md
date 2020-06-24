@@ -27,7 +27,7 @@ We will provide you by email with the link and password to the Zoom channel in w
 #### Videos and Tutorials
 
 * Introduction to markup and text encoding
-  - [Video: What is Markup, and a Brief History](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ee7fd244-ee40-4c98-ac31-abcd0145a3ea).
+  - [Video: What is Markup, and a Brief History](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fccf4339-fd4a-4135-aee1-abdb010b97da).
   - Download the [slideshow](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-markup20.pdf).
 * Markdown tutorial
   - [Video: A Markdown Primer, and Available Tools](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=cdb4e181-25e5-43d6-a839-abcd014e744c).
