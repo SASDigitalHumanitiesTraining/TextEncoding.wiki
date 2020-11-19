@@ -6,18 +6,15 @@ Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
 <img alt="Text encoding" src="https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/dunciad_pg.png" width="300" align="right"/>
 
-
 * This online workshop will use asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
 
 Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over two separate short meetings at 2 pm (UK time), on Monday, and at 12 on Friday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
 In preparation for the first session on Monday, please install a text editor:  
 
-- Mac users: download and install the Atom text editor (https://atom.io/). Then click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
+- Default: download and install the Atom text editor (https://atom.io/). Then click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
  
-- Windows: download and install Visual Studio Code (https://code.visualstudio.com/Download).
-
-Alternatively, you can use the web-based Markdown editing app, Dillinger (https://dillinger.io/).
+- If you have any problem with Atom, you can try: download and install Visual Studio Code (https://code.visualstudio.com/Download), or the web-based Markdown editing app, Dillinger (https://dillinger.io/).
 
 For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
 
