@@ -1,8 +1,9 @@
 # Text Encoding for Ancient and Modern Literature, Languages and History
 
+Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
+
 <img alt="Text encoding" src="http://blogs.bodleian.ox.ac.uk/digital/wp-content/uploads/sites/166/2016/10/AM04.MS_.jpg" width="300" align="right">(Image: James Cummings)</img>
 
-Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
 * This online workshop will use asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
 
