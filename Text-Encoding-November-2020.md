@@ -9,9 +9,9 @@ Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
 * This online workshop will use asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
 
-Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over three separate short meetings at 3pm (UK time), on Tuesday and Friday next week and the following Monday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
+Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over two separate short meetings at 2 pm (UK time), on Monday, and at 12 on Friday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
-In preparation for the first session on Tuesday, please install a text editor:  
+In preparation for the first session on Monday, please install a text editor:  
 
 - Mac users: download and install the Atom text editor (https://atom.io/). Then click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
  
