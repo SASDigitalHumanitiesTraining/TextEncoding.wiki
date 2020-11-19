@@ -1,6 +1,6 @@
 # Text Encoding for Ancient and Modern Literature, Languages and History
 
-<img alt="Text encoding" src="https://www.dropbox.com/s/67w1td3ote31k7m/recogito.png?dl=0" width="300" align="right"/>
+<img alt="Text encoding" src="http://blogs.bodleian.ox.ac.uk/digital/wp-content/uploads/sites/166/2016/10/AM04.MS_.jpg" width="300" align="right"/>
 
 Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
