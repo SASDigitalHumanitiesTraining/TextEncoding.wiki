@@ -1,5 +1,7 @@
 # Text Encoding for Ancient and Modern Literature, Languages and History
 
+## November 23–30, 2020 
+
 Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
 <img alt="Text encoding" src="http://blogs.bodleian.ox.ac.uk/digital/wp-content/uploads/sites/166/2016/10/AM04.MS_.jpg" width="300" align="right">(Image: James Cummings)</img>
