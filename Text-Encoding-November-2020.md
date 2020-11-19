@@ -38,20 +38,22 @@ We will provide you by email with the link to the YouTube channel in which the s
 #### Exercise
 
 1. Download the page of Alexander Pope's *Dunciad* [here](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/page139_pope_dunciad_1743.jpg).
-2. Confer with your partner on the document--discuss some of the challenges, what you would like to represent, and how.
-3. Either individually or in consultation with your partner, encode the page in Markdown in the Atom text editor. (Hint: start with transcription and basic text structure first.)
+2. Confer with your group on the document--discuss some of the challenges, what you would like to represent, and how.
+3. Either individually or in consultation with the whole group, encode the page in Markdown in the Atom text editor. (Hint: start with transcription and basic text structure first.)
 4. Preview the encoded page in the Atom text editor.
 5. Open the html rendering of the file in Atom.
 
 #### Discussion questions
 
-Using the GitHub Issues forum, please discuss the following questions with the other participants and instructors. You may use the forum as a web interface, or set up your account as an email list, either works fine.
+Using the [GitHub Issues forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues), please discuss the following questions with the other participants and instructors.
 
 1. Is Markdown or HTML better suited to encoding this example? (Is there any difference?)
 1. What might we want to be able to encode in this text that Markdown/HTML doesn’t allow?
 1. What features might you want to add that are only possible in the digital medium?
 1. Do you think you have to sacrifice display for semantics? (Or vice versa?)
 1. Who is the imagined audience of your web page? Does that affect the decisions you made?
+
+* If you need any additional technical help with this exercise, you may ask in [this forum ticket](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues/3).
 
 ### Session 2: Annotation
 
