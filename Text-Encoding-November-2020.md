@@ -4,7 +4,7 @@
 
 Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
-<img alt="Text encoding" src="http://blogs.bodleian.ox.ac.uk/digital/wp-content/uploads/sites/166/2016/10/AM04.MS_.jpg" width="300" align="right">(Image: James Cummings)</img>
+<img alt="Text encoding" src="https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/dunciad_pg.png" width="300" align="right"/>
 
 
 * This online workshop will use asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
@@ -21,7 +21,7 @@ Alternatively, you can use the web-based Markdown editing app, Dillinger (https:
 
 For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
 
-We will provide you by email with the link and password to the Zoom channel in which the sessions will take place. You will also be provided with some online tutorials (video or text) to view after the first session, some optional readings, and details of an exercise to complete before the Friday session. For the feedback and discussion, we will use an online discussion forum, to which you will all be invited. You may unsubscribe from the forum at the end of the workshop or at any time.
+We will provide you by email with the link to the YouTube channel in which the sessions will take place. You will also be provided with some online tutorials (video or text) to view after the first session, some optional readings, and details of an exercise to complete before the Friday session. For the feedback and discussion, we will use an online discussion forum, to which you will all be invited. You may unsubscribe from the forum at the end of the workshop or at any time.
 
 ### Session 1: Markdown and HTML
 
@@ -48,7 +48,7 @@ We will provide you by email with the link and password to the Zoom channel in w
 
 #### Discussion questions
 
-Using the Google forum to which you have all been invited, please discuss the following questions with the other participants and instructors. You may use the forum as a web interface, or set up your account as an email list, either works fine.
+Using the GitHub Issues forum, please discuss the following questions with the other participants and instructors. You may use the forum as a web interface, or set up your account as an email list, either works fine.
 
 1. Is Markdown or HTML better suited to encoding this example? (Is there any difference?)
 1. What might we want to be able to encode in this text that Markdown/HTML doesn’t allow?
