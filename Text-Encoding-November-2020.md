@@ -1,10 +1,10 @@
-# Text Encoding
+# Text Encoding for Ancient and Modern Literature, Languages and History
 
 <img alt="Text encoding" src="https://symphony-live-new2.s3.amazonaws.com/XuJDlTdpkZaObTdOzANKsDxYDJDqwoidNInlzb3aPQhofjWgl4AkN63XGDNocWfD/text-encoding.png" width="300" align="right"/>
 
 Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
-* This online workshop will use a mix of real-time and asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
+* This online workshop will use asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
 
 Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over three separate short meetings at 3pm (UK time), on Tuesday and Friday next week and the following Monday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
