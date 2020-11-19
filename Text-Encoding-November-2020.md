@@ -1,6 +1,6 @@
 # Text Encoding for Ancient and Modern Literature, Languages and History
 
-<img alt="Text encoding" src="https://symphony-live-new2.s3.amazonaws.com/XuJDlTdpkZaObTdOzANKsDxYDJDqwoidNInlzb3aPQhofjWgl4AkN63XGDNocWfD/text-encoding.png" width="300" align="right"/>
+<img alt="Text encoding" src="https://recogito.pelagios.org/" width="300" align="right"/>
 
 Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
