@@ -8,12 +8,11 @@ Tutors: Jonathan Blaney, Gabriel Bodard, Christopher Ohge
 
 * This online workshop will use asynchronous teaching to introduce participants to a range of practices and issues in text encoding and annotation. We will work hands-on with HTML and Markdown or “Wikitext” encoding, and the Recogito annotation platform, and discuss the theory and context of text encoding in academic research and editing. We will mention XML and TEI but not work hands-on with this more complex form of text encoding.
 
-Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over two separate short meetings at 2 pm (UK time), on Monday, and at 12 on Friday. It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
+Thank you for registering for the Text Encoding for Ancient and Modern Literature, Languages and History workshop jointly run by the ICS, IES, IHR and IMLR at the University of London. This training will be offered over two separate short meetings at [14:00 GMT on Monday](https://youtu.be/-Jw_hUv4hcY), and at [12:00 GMT on Friday](https://youtu.be/kdsvrs1trhk). It is essential that you commit to attending all three sessions, and to doing at least a couple of hours of preparation and practice between the sessions; there will also be group work and discussion.
 
 In preparation for the first session on Monday, please install a text editor:  
 
 - Default: download and install the Atom text editor (https://atom.io/). Then click on Atom > Preferences > +Install and type 'markdown-preview-enhanced' in the Search packages box.
- 
 - If you have any problem with Atom, you can try: download and install Visual Studio Code (https://code.visualstudio.com/Download), or the web-based Markdown editing app, Dillinger (https://dillinger.io/).
 
 For the Friday session you will also want to have created an account on the Recogito website (https://recogito.pelagios.org/).
@@ -24,6 +23,7 @@ We will provide you by email with the link to the YouTube channel in which the s
 
 #### Videos and Tutorials
 
+* **Live session: introduction to workshop and instructions: https://youtu.be/-Jw_hUv4hcY**
 * Introduction to markup and text encoding
   - [Video: What is Markup, and a Brief History](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=fccf4339-fd4a-4135-aee1-abdb010b97da).
   - Download the [slideshow](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-markup20.pdf).
@@ -59,6 +59,7 @@ Using the [GitHub Issues forum](https://github.com/SASDigitalHumanitiesTraining/
 
 #### Videos and Tutorials
 
+* **Live session: follow-up and introduction to exercise 2: https://youtu.be/kdsvrs1trhk**
 * [Recogito video tutorial from Sunoikisis Digital Classics](https://youtu.be/Jmy64_CeZwI?t=3369) (start at 56:00 for c.25 minutes)
 * [Recogito tutorial from Pelagios](https://github.com/pelagios/pelagios.github.io/wiki)
 
