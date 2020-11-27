@@ -84,6 +84,7 @@ Using the [GitHub Issues forum](https://github.com/SASDigitalHumanitiesTraining/
 1. Were there things you wanted to annotate that Recogito did not enable?
 
 ### Session 3: Further resources
+* [Intro to XML and TEI video](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=89733115-5cf2-41d1-b237-abe1011be6fb)
 * [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * Resources for learning the Text Encoding Initiative (TEI) guidelines, also includes their Gentle Introduction to XML: https://tei-c.org/Support/Learn/
 * EpiDoc, a set of guidelines for encoding ancient documents in TEI XML: http://www.stoa.org/epidoc/gl/latest/
