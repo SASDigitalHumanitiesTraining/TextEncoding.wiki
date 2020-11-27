@@ -87,6 +87,6 @@ Using the [GitHub Issues forum](https://github.com/SASDigitalHumanitiesTraining/
 * [Intro to XML and TEI video](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=89733115-5cf2-41d1-b237-abe1011be6fb)
 * [Issues and resources for multilingual digital research](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/Issues%20and%20resources%20for%20multilingual%20digital%20research.pdf)
 * Resources for learning the Text Encoding Initiative (TEI) guidelines, also includes their Gentle Introduction to XML: https://tei-c.org/Support/Learn/
-* EpiDoc, a set of guidelines for encoding ancient documents in TEI XML: http://www.stoa.org/epidoc/gl/latest/
+* EpiDoc, a set of guidelines for encoding ancient documents in TEI XML: http://epidoc.stoa.org/gl/latest/
 * [Online tutorials for EpiDoc](https://github.com/EpiDoc/Tutorials/wiki)
 * Free online lesson on using XSLT to transform XML, including a brief intro to XML and advice on software: https://programminghistorian.org/en/lessons/transforming-xml-with-xsl
