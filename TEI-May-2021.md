@@ -19,13 +19,15 @@ We strongly suggest that you download the oXygen (https://www.oxygenxml.com/xml_
 
 **Day 1 (Mon 17th)**: What is TEI? (What we’re not covering: apparatus; transformation; …)
 Introduce ourselves
-What is TEI (briefly—cf. video)
-What we’re not covering: apparatus; transformation; publication
-How to use issuetracker
+
+- What is TEI (briefly—cf. video)
+- What we’re not covering: apparatus; transformation; publication
+- How to use issuetracker
 
 **Day 2 (Weds 19th)**: TEI Customisations workshops
 
-Stream 1 (with CMO): 14.00–15.00 BST
-Stream 2 (with GB): 16.00–17.00 BST
+- Stream 1 (with CMO): 14.00–15.00 BST
+
+- Stream 2 (with GB): 16.00–17.00 BST
 
 **Day 3 (Fri 21st)**: review
