@@ -1,10 +1,8 @@
 # Introduction to TEI for scholarly texts
 
-## Digital Humanities Research Hub
+## May 17–21, 2021
 
-### Tutors: Gabriel Bodard & Christopher Ohge
-
-### May 17–21, 2021
+### Tutors: Gabriel Bodard & Christopher Ohge 
 
 
 Textual scholars and other philologists, who want to learn about digital methods in their field for editing and publishing texts, may find this introductory workshop useful.
