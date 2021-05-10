@@ -13,7 +13,12 @@ By the end of the workshop, students will have a working familiarity with TEI st
 
 ### Software
 
-We strongly suggest that you download the oXygen (https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html) XML editor, which is an integrated development environment for XML editing and publishing. Alternatively, if you'd rather use a free text editor, [Atom](https://andrewdunning.ca/getting-started-editing-tei-xml-atom) or [Visual Studio Code](https://code.visualstudio.com/) would also suffice.
+You will need at least a basic text editor to do the exercises. We suggest that you download the oXygen (https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html) XML editor, which is an integrated development environment for XML editing and publishing. You will need to request a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html. 
+
+If you'd rather use a free text editor, [Atom](https://andrewdunning.ca/getting-started-editing-tei-xml-atom) or [Visual Studio Code](https://code.visualstudio.com/) would also suffice.
+
+If you would rather not download software, there is also a web-based text editor
+for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
