@@ -22,18 +22,22 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1 (Mon 17th)**: Welcome and introductions (to us, to you, to the workshop, the tutorials, the [forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues), etc.)
-
-Tutorials:
-
-* …
+**Day 1 (Mon 17th)**, 14:00–15:00 UK: Welcome and introductions (to us, to you, to the workshop, the tutorials, the [forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues), etc.)
 
 **Day 2 (Weds 19th)**: Check-in and introduction to TEI customisations streams. Two smaller groups (unrelated to streams):
 
 - Group 1 (with CMO): 14.00–15.00 BST
 - Group 2 (with GB): 16.00–17.00 BST
 
-Stream 1: EpiDoc
+**Day 3 (Fri 21st)**: review
+
+### Tutorials and exercises
+
+**Introduction to TEI**
+
+* …
+
+**Stream 1: EpiDoc**
 
 Tutorials:
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
@@ -46,9 +50,7 @@ Tutorials:
 * [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
 * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) (12 min)
 
-
-Stream 2: Anti-slavery Archive
+**Stream 2: Anti-slavery Archive**
 
 Tutorials:
-
-**Day 3 (Fri 21st)**: review
+* …
