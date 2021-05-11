@@ -22,17 +22,33 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1 (Mon 17th)**: What is TEI? (What we’re not covering: apparatus; transformation; …)
-Introduce ourselves
+**Day 1 (Mon 17th)**: Welcome and introductions (to us, to you, to the workshop, the tutorials, the [forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues), etc.)
 
-- What is TEI (briefly—cf. video)
-- What we’re not covering: apparatus; transformation; publication
-- How to use issuetracker
+Tutorials:
 
-**Day 2 (Weds 19th)**: TEI Customisations workshops
+* …
 
-- Stream 1 (with CMO): 14.00–15.00 BST
+**Day 2 (Weds 19th)**: Check-in and introduction to TEI customisations streams. Two smaller groups (unrelated to streams):
 
-- Stream 2 (with GB): 16.00–17.00 BST
+- Group 1 (with CMO): 14.00–15.00 BST
+- Group 2 (with GB): 16.00–17.00 BST
+
+Stream 1: EpiDoc
+
+Tutorials:
+* [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
+* [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
+* [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
+* [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) (17 min)
+* [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
+* [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
+* [Edition metadata](https://youtu.be/mlk1buDWfgU) ([slides](https://docs.google.com/presentation/d/1oC6It_EUlITKul7v9prKn9NMhM5hrd8l__ZQbBwA4eA/present)) (Gabriel Bodard) (16 min)
+* [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
+* [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) (12 min)
+
+
+Stream 2: Anti-slavery Archive
+
+Tutorials:
 
 **Day 3 (Fri 21st)**: review
