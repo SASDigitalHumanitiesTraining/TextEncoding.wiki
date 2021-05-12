@@ -35,59 +35,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 **Introduction to TEI**
 
-Asynchronous intro videos on YouTube
 
--   Exercise 1:
-
-    -   [[Rules of XML]{.underline}](https://youtu.be/qS5ZdfwMfIA)
-        > ([[slides]{.underline}](https://tinyurl.com/xmlrules)) (GB)
-        > (19 min)
-
-    -   [[Introduction to
-        > TEI]{.underline}](https://youtu.be/HSxnNK3ail4)
-        > ([[slides]{.underline}](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf))
-        > (CO) (19 min)
-
-    -   [[Introduction to
-        > Oxygen]{.underline}](https://youtu.be/JqnhTCpeIOg) (GB) (19
-        > min)
-
-    -   [[TEI Core
-        > Modules]{.underline}](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f)
-        > ([[slides]{.underline}](https://www.dropbox.com/s/wcru2twmwziqe2n/TEI_core_module.pptx?dl=0))
-        > (CO) (12 min)
-
-    -   Walkthrough: [[tagging structure of
-        > text]{.underline}](https://youtu.be/zkL_JJFBSLU) (GB) (22 min)
-
-    -   Walkthrough: [[tagging
-        > verse]{.underline}](https://www.youtube.com/watch?v=0WahqhB2maE)
-        > ([[poem]{.underline}](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1))
-        > (CO) (12 min)
-
-        -   Cf. [Verse Inscriptions](https://youtu.be/PGOCJBOMi6Q)
-            > ([slides](http://tinyurl.com/verseepidoc)) (Gabriel
-            > Bodard) (13 min)
-
-    -   Walkthrough: [[Tagging text-critical
-        > features]{.underline}](https://youtu.be/aQq-n3wCRbA) (GB) (25
-        > min)
-
-    -   [[Tagging
-        > names]{.underline}](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c)
-        > ([[slides]{.underline}](https://www.dropbox.com/s/agnwvjt8dvucbf7/TEI_Names_c.pptx?dl=0))
-        > (CO) (15 min)
-
-    -   Walkthrough: [[History and description of
-        > object]{.underline}](https://youtu.be/4--Ie5qIuGk) (GB & CO)
-        > (20 min)
-
-        -   msDesc
-            > [[slides]{.underline}](https://docs.google.com/presentation/d/1KOKC4pMnqKFAY5soTFYFK9WgEl0KKjZP0NiYEeyDo5E/edit?usp=sharing)
-
-<!-- -->
-
-**Stream 1: EpiDoc**
 
 Tutorials:
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
