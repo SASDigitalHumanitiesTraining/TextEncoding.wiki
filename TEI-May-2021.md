@@ -49,7 +49,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 - Walkthrough: [Tagging text-critical features](https://youtu.be/aQq-n3wCRbA) (Gabriel Bodard) [25 min]
 
-- [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
+- [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
 
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/msDesc.pdf)) (Gabriel Bodard and Christopher Ohge) [20 min]
 
