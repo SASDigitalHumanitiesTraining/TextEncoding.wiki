@@ -41,7 +41,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 - [Introduction to Oxygen](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) [19 min]
 
-- [TEI CoreModules](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f) ([slides](https://www.dropbox.com/s/wcru2twmwziqe2n/TEI_core_module.pptx?dl=0)) (Christopher Ohge) [12 min]
+- [TEI CoreModules](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/TEI_core_module.pdf)) (Christopher Ohge) [12 min]
 
 - Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard) [22 min]
 
@@ -49,9 +49,9 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 - Walkthrough: [Tagging text-critical features](https://youtu.be/aQq-n3wCRbA) (Gabriel Bodard) [25 min]
 
-- [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://www.dropbox.com/s/agnwvjt8dvucbf7/TEI_Names_c.pptx?dl=0)) (Christopher Ohge) [15 min]
+- [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
 
-- Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://docs.google.com/presentation/d/1KOKC4pMnqKFAY5soTFYFK9WgEl0KKjZP0NiYEeyDo5E/edit?usp=sharing)) (Gabriel Bodard and Christopher Ohge) [20 min]
+- Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/msDesc.pdf)) (Gabriel Bodard and Christopher Ohge) [20 min]
 
 
 **Stream 1: EpiDoc**
