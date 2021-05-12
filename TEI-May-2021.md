@@ -54,6 +54,8 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) (Gabriel Bodard and Christopher Ohge)
 [msDesc slides](https://docs.google.com/presentation/d/1KOKC4pMnqKFAY5soTFYFK9WgEl0KKjZP0NiYEeyDo5E/edit?usp=sharing)
 
+**Stream 1: EpiDoc**
+
 Tutorials:
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
 * [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
