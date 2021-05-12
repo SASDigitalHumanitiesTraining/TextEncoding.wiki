@@ -52,7 +52,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 - [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://www.dropbox.com/s/agnwvjt8dvucbf7/TEI_Names_c.pptx?dl=0)) (Christopher Ohge)
 
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) (Gabriel Bodard and Christopher Ohge)
-[msDesc slides](https://docs.google.com/presentation/d/1KOKC4pMnqKFAY5soTFYFK9WgEl0KKjZP0NiYEeyDo5E/edit?usp=sharing)
+([msDesc slides](https://docs.google.com/presentation/d/1KOKC4pMnqKFAY5soTFYFK9WgEl0KKjZP0NiYEeyDo5E/edit?usp=sharing))
 
 **Stream 1: EpiDoc**
 
