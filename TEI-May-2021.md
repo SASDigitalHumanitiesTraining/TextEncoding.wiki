@@ -39,13 +39,13 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 - [Introduction to TEI](https://youtu.be/HSxnNK3ail4) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf)) (Christopher Ohge)
 
-- [Introduction to Oxygen](https://youtu.be/JqnhTCpeIOg)
+- [Introduction to Oxygen](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard)
 
-- [TEI CoreModules](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f) ([slides](https://www.dropbox.com/s/wcru2twmwziqe2n/TEI_core_module.pptx?dl=0))
+- [TEI CoreModules](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f) ([slides](https://www.dropbox.com/s/wcru2twmwziqe2n/TEI_core_module.pptx?dl=0)) (Christopher Ohge)
 
-- Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU)
+- Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard)
 
-- Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) ([Click here for the poem](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1))
+- Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) ([Click here for the poem](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1)) (Christopher Ohge)
 
 - Walkthrough: [Tagging text-critical features](https://youtu.be/aQq-n3wCRbA) (Gabriel Bodard)
 
