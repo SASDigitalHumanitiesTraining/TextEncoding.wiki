@@ -77,5 +77,14 @@ Tutorials:
 
 **Stream 2: Anti-slavery Archive**
 
-Tutorials:
-* …
+Tutorials: [Coming soon]
+
+- Overview of anti-slavery ms collection
+
+- Poem ms transcription with revisions
+
+- Letter ms transcription (with \<correspDesc\>)
+
+- Prose extract transcription with revisions
+
+- Prosopography and named entities
