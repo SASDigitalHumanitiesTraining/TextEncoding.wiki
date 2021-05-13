@@ -74,16 +74,12 @@ Tutorials:
 
 * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) [12 min]
 
-**Stream 2: Anti-slavery Archive**
+**Stream 2: *Bow in the Cloud* Anti-slavery Archive**
 
-Tutorials: [Coming soon]
+Tutorials:
 
 - [Overview of anti-slavery ms collection](https://www.youtube.com/watch?v=LNE6MHNpX0Q) ([slides](https://drive.google.com/file/d/1Z1k13yYYei9ZERAEPjf69GkCqOM-qU4A/view?usp=sharing))
 
-- Poem ms transcription with revisions
-
-- Letter ms transcription (with \<correspDesc\>)
+- Walkthrough: [Encoding correspondence](https://www.youtube.com/watch?v=rwuTC6pcN8g) (CO) [9 min] 
 
 - Prose extract transcription with revisions
-
-- Prosopography and named entities
