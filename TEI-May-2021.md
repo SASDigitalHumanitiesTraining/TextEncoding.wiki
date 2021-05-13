@@ -78,7 +78,7 @@ Tutorials:
 
 Tutorials:
 
-- [Overview of anti-slavery ms collection](https://www.youtube.com/watch?v=LNE6MHNpX0Q) ([slides](https://drive.google.com/file/d/1Z1k13yYYei9ZERAEPjf69GkCqOM-qU4A/view?usp=sharing))
+- [Overview of anti-slavery ms collection](https://www.youtube.com/watch?v=LNE6MHNpX0Q) ([slides](https://drive.google.com/file/d/1Z1k13yYYei9ZERAEPjf69GkCqOM-qU4A/view?usp=sharing)) [15 min]
 
 - Walkthrough: [Encoding correspondence](https://www.youtube.com/watch?v=rwuTC6pcN8g) (CO) [9 min] 
 
