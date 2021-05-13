@@ -78,7 +78,7 @@ Tutorials:
 
 Tutorials: [Coming soon]
 
-- Overview of anti-slavery ms collection
+- [Overview of anti-slavery ms collection](https://www.youtube.com/watch?v=LNE6MHNpX0Q) ([slides](https://drive.google.com/file/d/1Z1k13yYYei9ZERAEPjf69GkCqOM-qU4A/view?usp=sharing))
 
 - Poem ms transcription with revisions
 
