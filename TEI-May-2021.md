@@ -93,7 +93,7 @@ Tutorials:
 
 - Walkthrough: [Encoding correspondence](https://www.youtube.com/watch?v=rwuTC6pcN8g) (CO) [9 min] 
 
-- Prose extract transcription with revisions
+- Prose extract transcription with revisions [coming soon]
 
 Exercise:
 
