@@ -83,3 +83,11 @@ Tutorials:
 - Walkthrough: [Encoding correspondence](https://www.youtube.com/watch?v=rwuTC6pcN8g) (CO) [9 min] 
 
 - Prose extract transcription with revisions
+
+Exercises:
+
+a. Correspondence: [Letter from Lord Morpeth to Mary Anne Rawson (1834)](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00112/1)
+
+b. Poem with revisions: [Elizabeth Walker, 'The Triumph of Freedom' (English MS 415/131)](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00131/1)
+
+c. [Notes to the Preface, with revisions](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00199-A-00001/1)
