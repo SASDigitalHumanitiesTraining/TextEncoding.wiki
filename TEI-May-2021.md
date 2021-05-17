@@ -21,7 +21,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1 (Mon 17th)**, 14:00–15:00 UK time (BST): Welcome and introductions (to us, to you, to the workshop, the tutorials, the [forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues), etc.)
+**Day 1 (Mon 17th)**, 14:00–15:00 UK time (BST): Welcome and introductions
 
 **Day 2 (Weds 19th)**: Check-in and introduction to TEI customisations streams. Two smaller groups (unrelated to streams):
 
