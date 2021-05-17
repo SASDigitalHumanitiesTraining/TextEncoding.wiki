@@ -32,49 +32,47 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Tutorials and exercises
 
-**Introduction to TEI**
+**Introduction to TEI** (Monday & Tuesday)
 
 - [Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) [19 min]
-
 - [Introduction to TEI](https://youtu.be/HSxnNK3ail4) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf)) (Christopher Ohge) [19 min]
-
 - [Introduction to Oxygen](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) [19 min]
-
 - [TEI CoreModules](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_core_module.pdf)) (Christopher Ohge) [12 min]
-
 - Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard) [22 min]
-
 - Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) ([Click here for the poem](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1)) (Christopher Ohge) [12 min]
-
 - Walkthrough: [Tagging text-critical features](https://youtu.be/aQq-n3wCRbA) (Gabriel Bodard) [25 min]
-
 - [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
-
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/msDesc.pdf)) (Gabriel Bodard and Christopher Ohge) [20 min]
 
+Exercise:
 
-**Stream 1: EpiDoc**
+Practice encoding basic features in either a text you are interested in, or choose some from the following list of examples and copy-paste into Oxygen:
+
+* [The first page of the _Iliad_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0217%3Abook%3D1%3Acard%3D1) in Samuel Butler's English translation
+* [The first page of the _Iliad_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0133) in ancient Greek
+* [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0052%3Abook%3D1) in John Dryden's English translation
+* [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1) in Latin
+
+**Stream 1: EpiDoc** (Wednesday & Thursday)
 
 Tutorials:
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) [13 min]
-
 * [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) [18 min]
-
 * [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) [10 min]
-
 * [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) [17 min]
-
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) [8 min]
-
 * [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) [14 min]
-
 * [Edition metadata](https://youtu.be/mlk1buDWfgU) ([slides](https://docs.google.com/presentation/d/1oC6It_EUlITKul7v9prKn9NMhM5hrd8l__ZQbBwA4eA/present)) (Gabriel Bodard) [16 min]
-
 * [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) [9 min]
-
 * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) [12 min]
 
-**Stream 2: *Bow in the Cloud* Anti-slavery Archive**
+Exercise:
+
+Try to encode some inscriptions of papyri, either texts that you know already, or some from the following examples:
+
+* tba
+
+**Stream 2: *Bow in the Cloud* Anti-slavery Archive** (Wednesday & Thursday)
 
 Tutorials:
 
@@ -84,7 +82,7 @@ Tutorials:
 
 - Prose extract transcription with revisions
 
-**Exercises:**
+Exercise:
 
 These exercises have you practicing on three different kinds of texts from the *Bow in the Cloud* archive, but you are free to practice on your own projects if that suits you.
 
