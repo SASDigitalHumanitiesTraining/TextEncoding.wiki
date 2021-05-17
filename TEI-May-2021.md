@@ -103,4 +103,4 @@ These exercises have you practicing on three different kinds of texts from the *
 
 - Poem with revisions: [Elizabeth Walker, 'The Triumph of Freedom' (English MS 415/131)](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00131/1)
 
-- [Notes to the Preface, with revisions](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00199-A-00001/1)
+- Rawson's [Notes to the Preface, with revisions](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00199-A-00001/1)
