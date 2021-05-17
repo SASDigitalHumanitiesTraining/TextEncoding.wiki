@@ -28,6 +28,8 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 - Group 1 (with CO): 14.00–15.00 BST
 - Group 2 (with GB): 16.00–17.00 BST
 
+Thursday May 20th, 13:00 BST: Public seminar: [Christopher Ohge, Editorial Transformations and Minimal Computing at the Melville Electronic Library](https://sas.ac.uk/events/event/24369) (free but booking required)
+
 **Day 3 (Fri 21st)**, 14:00–15:00 BST: review.
 
 ### Tutorials and exercises
