@@ -68,9 +68,20 @@ Tutorials:
 
 Exercise:
 
-Try to encode some inscriptions of papyri, either texts that you know already, or some from the following examples:
+Try to encode some inscriptions of papyri, either texts that you know already, or copy/paste into Oxygen a few from the following examples:
 
-* tba
+* [Latin funerary monument from Orolaunum](https://edh-www.adw.uni-heidelberg.de/inschrift/HD000632)
+* [Latin funerary monument from Celeia](https://edh-www.adw.uni-heidelberg.de/inschrift/HD017908)
+* [Latin honorific text from Lepcis Magna](https://edh-www.adw.uni-heidelberg.de/inschrift/HD059465)
+* [Latin legal inscription from Emporiae](https://edh-www.adw.uni-heidelberg.de/inschrift/HD013462)
+* [Greek building inscription from Cherson](https://iospe.kcl.ac.uk/5.14.html)
+* [Greek funerary inscription from Tyras](https://iospe.kcl.ac.uk/1.33.html)
+* [Greek honorific inscription from Aphrodisias](http://insaph.kcl.ac.uk/iaph2007/iAph120003.html)
+* [Greek civic decree from Cyrene](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html)
+* [Fragmentary Latin letter from Roman Egypt](https://papyri.info/ddbdp/c.ep.lat;;2)
+* [Greek papyrus from Herakleopolites](https://papyri.info/ddbdp/p.heid;10;447)
+* [Greek tax invoice from Hermopolites](https://papyri.info/ddbdp/p.heid;10;457)
+* [Proclamation from Oxyrhynchus](https://papyri.info/ddbdp/p.oxy;33;2664)
 
 **Stream 2: *Bow in the Cloud* Anti-slavery Archive** (Wednesday & Thursday)
 
