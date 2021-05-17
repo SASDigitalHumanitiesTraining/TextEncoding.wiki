@@ -86,7 +86,7 @@ Tutorials:
 
 **Exercises:**
 
-These exercises have you practicing on three different kinds of texts from the *Bow in the Cloud* archive, but you are more than free to practice on your own projects if that suits you.
+These exercises have you practicing on three different kinds of texts from the *Bow in the Cloud* archive, but you are free to practice on your own projects if that suits you.
 
 a. Correspondence: [Letter from Lord Morpeth to Mary Anne Rawson (1834)](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00415-00112/1)
 
