@@ -91,9 +91,9 @@ Tutorials:
 
 - [Overview of anti-slavery ms collection](https://www.youtube.com/watch?v=LNE6MHNpX0Q) ([slides](https://drive.google.com/file/d/1Z1k13yYYei9ZERAEPjf69GkCqOM-qU4A/view?usp=sharing)) [15 min]
 
-- Walkthrough: [Encoding correspondence](https://www.youtube.com/watch?v=rwuTC6pcN8g) (CO) [9 min] 
+- Walkthrough: [Encoding correspondence](https://www.youtube.com/watch?v=rwuTC6pcN8g) [9 min] 
 
-- [Prose extract transcription with revisions](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6dbfd64b-8332-46ed-955b-ad2d00d4b9cb)
+- [Prose extract transcription with revisions](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6dbfd64b-8332-46ed-955b-ad2d00d4b9cb) [7 min]
 
 Exercise:
 
