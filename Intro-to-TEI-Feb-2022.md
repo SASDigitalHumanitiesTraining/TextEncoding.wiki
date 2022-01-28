@@ -21,16 +21,11 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1 (Mon 17th)**, 14:00–15:00 UK time (BST): Welcome and introductions
+**Day 1 (21 February) 3:30 UK time (GMT): Welcome and introductions
 
-**Day 2 (Weds 19th)**: Check-in and introduction to TEI customisations streams. Two smaller groups (unrelated to streams):
+**Day 2 (23 February)**: 3:30 UK time (GMT). Review exercises from Day 1.
 
-- Group 1 (with CO): 14.00–15.00 BST
-- Group 2 (with GB): 16.00–17.00 BST
-
-Thursday May 20th, 13:00 BST: Public seminar: [Christopher Ohge, Editorial Transformations and Minimal Computing at the Melville Electronic Library](https://sas.ac.uk/events/event/24369) (free but booking required)
-
-**Day 3 (Fri 21st)**, 14:00–15:00 BST: review.
+**Day 3 (25 February)**, 3:30 UK time (GMT). Review exercises from Day 2 and workshop review.
 
 ### Tutorials and exercises
 
