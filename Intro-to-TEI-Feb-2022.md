@@ -41,7 +41,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 - [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/msDesc.pdf)) (Gabriel Bodard and Christopher Ohge) [20 min]
 
-Exercise:
+**Exercise:**
 
 Practice encoding basic features in either a text you are interested in, or choose some from the following list of examples and copy-paste into Oxygen:
 
@@ -52,7 +52,7 @@ Practice encoding basic features in either a text you are interested in, or choo
 
 **Approach 1: EpiDoc** (Wednesday & Friday)
 
-Tutorials:
+**Tutorials:**
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) [13 min]
 * [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) [18 min]
 * [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) [10 min]
@@ -63,7 +63,7 @@ Tutorials:
 * [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) [9 min]
 * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) [12 min]
 
-Exercise:
+**Exercise:**
 
 Try to encode some inscriptions of papyri, either texts that you know already, or copy/paste into Oxygen a few from the following examples:
 
@@ -82,7 +82,7 @@ Try to encode some inscriptions of papyri, either texts that you know already, o
 
 **Approach 2: *Bow in the Cloud* Anti-slavery Archive** (Wednesday & Thursday)
 
-Tutorials:
+**Tutorials:**
 
 - [Overview of anti-slavery ms collection](https://www.youtube.com/watch?v=LNE6MHNpX0Q) ([slides](https://drive.google.com/file/d/1Z1k13yYYei9ZERAEPjf69GkCqOM-qU4A/view?usp=sharing)) [15 min]
 
@@ -90,7 +90,7 @@ Tutorials:
 
 - [Prose extract transcription with revisions](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6dbfd64b-8332-46ed-955b-ad2d00d4b9cb) [7 min]
 
-Exercise:
+**Exercise:**
 
 These exercises have you practicing on three different kinds of texts from the *Bow in the Cloud* archive, but you are free to practice on your own projects if that suits you.
 
