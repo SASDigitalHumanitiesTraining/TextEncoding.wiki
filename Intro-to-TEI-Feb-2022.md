@@ -6,7 +6,7 @@
 
 <img alt="TEI for scholarly texts" src="https://symphony-live-new2.s3.amazonaws.com/11sn8KTsgPbJ2kDhhrgaQqPlREWXX1eFlhXlvomQgS4TPBTkPqNh4gmQGcxVuoTS/Introduction%20to%20TEI%20for%20scholarly%20texts.png" width="300" align="right"/>
 
-This workshop introduces the use of TEI (Text Encoding Initiative) XML for marking up literary and historical texts and critical editions. Delivered via a mix of asynchronous video tutorials and brief live sessions on Monday, Wednesday and Friday, we will offer basic instruction in encoding text editions in TEI using a standard XML editor. Participants will be introduces a two different approaches to TEI usage and subsets (including EpiDoc for ancient texts, and modern multi-genre manuscripts), and have the opportunity practice the skills learned on their own texts (or some sample texts provided) and ask for help and feedback throughout the workshop as required. No prior experience in XML or coding is expected.
+This workshop introduces the use of TEI (Text Encoding Initiative) for marking up literary and historical texts and critical editions in XML. Delivered via a mix of asynchronous video tutorials and brief live sessions on Monday, Wednesday, and Friday, we will offer basic instruction in encoding scholarly editions in TEI using a standard XML editor. Participants will be introduced to two different approaches to TEI usage and subsets (including EpiDoc for ancient texts, and modern multi-genre manuscripts), and have the opportunity practice the skills learned on their own texts (or some sample texts provided) and ask for help and feedback throughout the workshop as required. No prior experience in XML or coding is expected.
 
 By the end of the workshop, students will have a working familiarity with TEI structures and vocabularies, and be able to articulate what models might be appropriate for specific editions.
 
@@ -29,7 +29,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Tutorials and exercises
 
-**Introduction to TEI** (Monday & Wednesday)
+#### Introduction to TEI** (Monday & Wednesday)
 
 - [Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) [19 min]
 - [Introduction to TEI](https://youtu.be/HSxnNK3ail4) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf)) (Christopher Ohge) [19 min]
@@ -50,7 +50,7 @@ Practice encoding basic features in either a text you are interested in, or choo
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0052%3Abook%3D1) in John Dryden's English translation
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1) in Latin
 
-**Approach 1: EpiDoc** (Wednesday & Friday)
+#### Approach 1: EpiDoc (Wednesday & Friday)
 
 **Tutorials:**
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) [13 min]
@@ -80,7 +80,7 @@ Try to encode some inscriptions of papyri, either texts that you know already, o
 * [Greek tax invoice from Hermopolites](https://papyri.info/ddbdp/p.heid;10;457)
 * [Proclamation from Oxyrhynchus](https://papyri.info/ddbdp/p.oxy;33;2664)
 
-**Approach 2: *Bow in the Cloud* Anti-slavery Archive** (Wednesday & Thursday)
+#### Approach 2: *Bow in the Cloud* Anti-slavery Archive (Wednesday & Thursday)
 
 **Tutorials:**
 
