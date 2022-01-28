@@ -21,15 +21,15 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1 (21 February) 3:30 UK time (GMT): Welcome and introductions
+**Day 1 (21 February)**: 3:30 UK time (GMT): Welcome and introductions
 
-**Day 2 (23 February)**: 3:30 UK time (GMT). Review exercises from Day 1.
+**Day 2** (23 February)**: 3:30 UK time (GMT). Review exercises from Day 1.
 
-**Day 3 (25 February)**, 3:30 UK time (GMT). Review exercises from Day 2 and workshop review.
+**Day 3** (25 February)**: 3:30 UK time (GMT). Review exercises from Day 2 and workshop review.
 
 ### Tutorials and exercises
 
-**Introduction to TEI** (Monday & Tuesday)
+**Introduction to TEI** (Monday & Wednesday)
 
 - [Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) [19 min]
 - [Introduction to TEI](https://youtu.be/HSxnNK3ail4) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf)) (Christopher Ohge) [19 min]
@@ -50,7 +50,7 @@ Practice encoding basic features in either a text you are interested in, or choo
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0052%3Abook%3D1) in John Dryden's English translation
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1) in Latin
 
-**Stream 1: EpiDoc** (Wednesday & Thursday)
+**Stream 1: EpiDoc** (Wednesday & Friday)
 
 Tutorials:
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) [13 min]
