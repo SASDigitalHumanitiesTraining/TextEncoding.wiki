@@ -29,7 +29,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Tutorials and exercises
 
-#### Introduction to TEI** (Monday & Wednesday)
+#### Introduction to TEI (Monday & Wednesday)
 
 - [Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) [19 min]
 - [Introduction to TEI](https://youtu.be/HSxnNK3ail4) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf)) (Christopher Ohge) [19 min]
