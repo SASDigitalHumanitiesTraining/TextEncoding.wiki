@@ -21,11 +21,11 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1 (21 February)**: 3:30 UK time (GMT): Welcome and introductions
+**Day 1** (21 Feb): 15:30 UK time (GMT): Welcome and introductions
 
-**Day 2** (23 February)**: 3:30 UK time (GMT). Review exercises from Day 1.
+**Day 2** (23 Feb): 15:30 UK time (GMT). Review exercises from Day 1.
 
-**Day 3** (25 February)**: 3:30 UK time (GMT). Review exercises from Day 2 and workshop review.
+**Day 3** (25 Feb): 15:30 UK time (GMT). Review exercises from Day 2 and workshop review.
 
 ### Tutorials and exercises
 
@@ -50,7 +50,7 @@ Practice encoding basic features in either a text you are interested in, or choo
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0052%3Abook%3D1) in John Dryden's English translation
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1) in Latin
 
-**Stream 1: EpiDoc** (Wednesday & Friday)
+**Approach 1: EpiDoc** (Wednesday & Friday)
 
 Tutorials:
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) [13 min]
@@ -80,7 +80,7 @@ Try to encode some inscriptions of papyri, either texts that you know already, o
 * [Greek tax invoice from Hermopolites](https://papyri.info/ddbdp/p.heid;10;457)
 * [Proclamation from Oxyrhynchus](https://papyri.info/ddbdp/p.oxy;33;2664)
 
-**Stream 2: *Bow in the Cloud* Anti-slavery Archive** (Wednesday & Thursday)
+**Approach 2: *Bow in the Cloud* Anti-slavery Archive** (Wednesday & Thursday)
 
 Tutorials:
 
