@@ -65,7 +65,7 @@ Practice encoding basic features in either a text you are interested in, or choo
 
 **Exercise:**
 
-Try to encode some inscriptions of papyri, either texts that you know already, or copy/paste into Oxygen a few from the following examples:
+Try to encode some inscriptions or papyri, either texts that you know already, or copy/paste into Oxygen a few from the following examples:
 
 * [Latin funerary monument from Orolaunum](https://edh-www.adw.uni-heidelberg.de/inschrift/HD000632)
 * [Latin funerary monument from Celeia](https://edh-www.adw.uni-heidelberg.de/inschrift/HD017908)
