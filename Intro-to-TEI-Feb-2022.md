@@ -32,7 +32,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 #### Introduction to TEI (Monday & Wednesday)
 
 - [Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) [19 min]
-- [Introduction to TEI](https://youtu.be/Bu5L8xEmHwI) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/Intro-to-XML-and-TEI-2021.pdf)) (Christopher Ohge) [17 min]
+- [Introduction to TEI XML](https://youtu.be/Bu5L8xEmHwI) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/intro-to-tei-xml-2022.pdf)) (Christopher Ohge) [17 min]
 - [Introduction to Oxygen](https://youtu.be/TO5ouQPQVIs) (Gabriel Bodard) [23 min]
 - [TEI CoreModules](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f1c93be4-9685-4848-8ba7-abe2010b561f) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_core_module.pdf)) (Christopher Ohge) [12 min]
 - Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard) [22 min]
