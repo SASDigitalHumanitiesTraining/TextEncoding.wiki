@@ -80,7 +80,7 @@ Try to encode some inscriptions or papyri, either texts that you know already, o
 * [Greek tax invoice from Hermopolites](https://papyri.info/ddbdp/p.heid;10;457)
 * [Proclamation from Oxyrhynchus](https://papyri.info/ddbdp/p.oxy;33;2664)
 
-#### Approach 2: *Bow in the Cloud* Anti-slavery Archive (Wednesday & Thursday)
+#### Approach 2: *Bow in the Cloud* Anti-slavery Archive (Wednesday & Friday)
 
 **Tutorials:**
 
