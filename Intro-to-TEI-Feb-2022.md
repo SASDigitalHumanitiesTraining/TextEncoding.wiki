@@ -79,10 +79,10 @@ Practice encoding basic features in either a text you are interested in, or choo
 
 Try to encode some inscriptions or papyri, either texts that you know already, or copy/paste into Oxygen a few from the following examples:
 
-* [Latin funerary monument from Orolaunum](https://edh-www.adw.uni-heidelberg.de/inschrift/HD000632)
-* [Latin funerary monument from Celeia](https://edh-www.adw.uni-heidelberg.de/inschrift/HD017908)
-* [Latin honorific text from Lepcis Magna](https://edh-www.adw.uni-heidelberg.de/inschrift/HD059465)
-* [Latin legal inscription from Emporiae](https://edh-www.adw.uni-heidelberg.de/inschrift/HD013462)
+* [Latin Decree (fragmentary) from Ptolemais](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/P.100.html)
+* [Latin military epitaph from Cyrene](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.552.html)
+* [Latin building dedication from Lepcis Magna](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0338.html)
+* [Latin verse inscription from Bu Njem](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0918.html)
 * [Greek building inscription from Cherson](https://iospe.kcl.ac.uk/5.14.html)
 * [Greek funerary inscription from Tyras](https://iospe.kcl.ac.uk/1.33.html)
 * [Greek honorific inscription from Aphrodisias](http://insaph.kcl.ac.uk/iaph2007/iAph120003.html)
