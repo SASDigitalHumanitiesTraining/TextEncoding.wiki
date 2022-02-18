@@ -44,7 +44,8 @@ Now that you have a basic understanding of XML and TEI, and how to encode docume
 The video tutorials below are not strictly required, but they introduce you to a variety of TEI encoding methods for particular purposes, from encoding basic prose structure, poetry, performance texts, critical apparatus, names, and manuscript and object descriptions. 
   
 - Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard) [22 min]
-- Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) ([Click here for the poem](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1)) (Christopher Ohge) [12 min]
+- Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) (Christopher Ohge) [12 min]
+  - [Access the poem example](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1)
 - Walkthrough: tagging performance texts (TBD) (Christopher Ohge) [27 minutes]
   - Access the text of Milton's *Comus* [here](https://milton.host.dartmouth.edu/reading_room/comus/text.shtml)
   - Access the [example TEI file](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/TextEncoding/master/comus-performance-text-ex.xml)
