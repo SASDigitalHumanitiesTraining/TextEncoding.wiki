@@ -45,6 +45,7 @@ The video tutorials below are not strictly required, but they introduce you to a
   
 - Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard) [22 min]
 - Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) ([Click here for the poem](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1)) (Christopher Ohge) [12 min]
+- Walkthrough: [tagging performance texts](TBD) (Christopher Ohge) [27 minutes]
 - Walkthrough: [Tagging text-critical features](https://youtu.be/aQq-n3wCRbA) (Gabriel Bodard) [25 min]
 - [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/msDesc.pdf)) (Gabriel Bodard and Christopher Ohge) [20 min]
