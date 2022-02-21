@@ -29,6 +29,10 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Tutorials and exercises
 
+#### Text modelling
+
+We will start Day 1 with a group discussion on text modelling, which is an important thinking process to undertake before encoding. [Here are the slides](https://docs.google.com/presentation/d/1wxcRadJN3qyhwYN4TXdetvCunod3EeE2iwqFN9NT-6g/edit?usp=sharing) from a brief intro to modelling.
+
 #### Introduction to TEI (Monday & Wednesday)
 
 The following videos introduce you to the basics of TEI XML encoding, including the eXtensible Markup Language (XML), what the TEI is, and how to use the oXygen XML editor to encode your documents.
