@@ -21,7 +21,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 ### Schedule
 
-**Day 1** (21 Feb): 15:30 UK time (GMT): Welcome and introductions
+**Day 1** (21 Feb): 15:30 UK time (GMT): Welcome; introductions; group discussion of text modelling.
 
 **Day 2** (23 Feb): 15:30 UK time (GMT). Review exercises from Day 1.
 
