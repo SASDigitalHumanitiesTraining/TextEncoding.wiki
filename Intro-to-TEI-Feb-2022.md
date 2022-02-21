@@ -46,7 +46,7 @@ The video tutorials below are not strictly required, but they introduce you to a
 - Walkthrough: [tagging structure of text](https://youtu.be/zkL_JJFBSLU) (Gabriel Bodard) [22 min]
 - Walkthrough: [tagging verse](https://www.youtube.com/watch?v=0WahqhB2maE) (Christopher Ohge) [12 min]
   - [Access the poem example](https://www.digitalcollections.manchester.ac.uk/view/MS-ENGLISH-00414-00007/1)
-- Walkthrough: tagging performance texts (TBD) (Christopher Ohge) [27 minutes]
+- Walkthrough: [tagging performance texts](https://www.youtube.com/watch?v=HteBv-S2xLU) (Christopher Ohge) [27 minutes]
   - [Access the text of Milton's *Comus*](https://milton.host.dartmouth.edu/reading_room/comus/text.shtml)
   - Access the [example TEI file](https://raw.githubusercontent.com/SASDigitalHumanitiesTraining/TextEncoding/master/comus-performance-text-ex.xml)
 - Walkthrough: [Tagging text-critical features](https://youtu.be/aQq-n3wCRbA) (Gabriel Bodard) [25 min]
