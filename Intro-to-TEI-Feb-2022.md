@@ -31,7 +31,7 @@ for TEI XML: https://tei-web-editor.herokuapp.com/
 
 #### Text modelling
 
-We will start Day 1 with a group discussion on text modelling, which is an important thinking process to undertake before encoding. [Here are the slides](https://docs.google.com/presentation/d/1wxcRadJN3qyhwYN4TXdetvCunod3EeE2iwqFN9NT-6g/edit?usp=sharing) from a brief intro to modelling.
+We will start Day 1 with a group discussion on text modelling, which is an important thinking process to undertake before encoding. [Here are the slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/Text%20Modelling_TEI_22.pdf) from a brief intro to modelling.
 
 #### Introduction to TEI (Monday & Wednesday)
 
