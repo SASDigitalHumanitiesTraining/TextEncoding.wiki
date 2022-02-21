@@ -57,7 +57,7 @@ The video tutorials below are not strictly required, but they introduce you to a
 - [Tagging names](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=891a457a-3801-4d61-b290-abe800ff5d4c) ([slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/slides/TEI_Names_c.pdf)) (Christopher Ohge) [15 min]
 - Walkthrough: [History and description of object](https://youtu.be/4--Ie5qIuGk) ([msDesc slides](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/slides/msDesc.pdf)) (Gabriel Bodard and Christopher Ohge) [20 min]
 
-**Exercise:**
+**Exercise 1 (Monday–Wednesday):**
 
 Practice encoding basic features in either a text you are interested in, or choose some from the following list of examples and copy-paste into Oxygen:
 
@@ -65,6 +65,8 @@ Practice encoding basic features in either a text you are interested in, or choo
 * [The first page of the _Iliad_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0133) in ancient Greek
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0052%3Abook%3D1) in John Dryden's English translation
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1) in Latin
+
+### Exercise 2 (Wednesday–Friday):
 
 #### Approach 1: EpiDoc (Wednesday & Friday)
 
