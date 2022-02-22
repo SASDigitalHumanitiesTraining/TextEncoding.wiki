@@ -66,6 +66,12 @@ Practice encoding basic features in either a text you are interested in, or choo
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0052%3Abook%3D1) in John Dryden's English translation
 * [The start of the _Aeneid_](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0055%3Abook%3D1) in Latin
 
+Focus first on the two main requirements for a valid TEI document (other than the TEI root):
+
+1. `<teiHeader>`: fill in your basic metadata about publication and source. If you are doing materialist or manuscript study, try to fill in your manuscript description using `<msDesc>`.
+
+2. `<text>`: what needs to be included in your text? What are the essential tags for building structure and tagging semantic features? Will you need front matter, back matter?
+
 ### Exercise 2 (Wednesday–Friday):
 
 #### Approach 1: EpiDoc (Wednesday & Friday)
