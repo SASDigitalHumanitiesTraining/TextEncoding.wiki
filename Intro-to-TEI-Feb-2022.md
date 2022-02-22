@@ -72,7 +72,7 @@ Focus first on the two main requirements for a valid TEI document (other than th
 
 2. `<text>`: what needs to be included in your text? What are the essential tags for building structure and tagging semantic features? Will you need front matter, back matter?
 
-### Exercise 2 (Wednesday–Friday):
+### Day 2 (Wednesday–Friday):
 
 #### Approach 1: EpiDoc (Wednesday & Friday)
 
@@ -87,7 +87,7 @@ Focus first on the two main requirements for a valid TEI document (other than th
 * [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) [9 min]
 * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) [12 min]
 
-**Exercise:**
+**Exercise 2a:**
 
 Try to encode some inscriptions or papyri, either texts that you know already, or copy/paste into Oxygen a few from the following examples:
 
@@ -114,7 +114,7 @@ Try to encode some inscriptions or papyri, either texts that you know already, o
 
 - [Prose extract transcription with revisions](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6dbfd64b-8332-46ed-955b-ad2d00d4b9cb) [7 min]
 
-**Exercise:**
+**Exercise 2b:**
 
 These exercises have you practicing on three different kinds of texts from the *Bow in the Cloud* archive, but you are free to practice on your own projects if that suits you.
 
