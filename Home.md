@@ -5,7 +5,7 @@
 
 ## Advanced Digital Editing
 
-* [Advanced Digital Editing workshop](Advaced-Digital-Editing-April-2022), April 26, 27, 29, 2022 (taught by Christopher Ohge, Gabriel Bodard)
+* [Advanced Digital Editing workshop](Advanced-Digital-Editing-April-2022), April 26, 27, 29, 2022 (taught by Christopher Ohge, Gabriel Bodard)
 
 ## Text Encoding for Ancient and Modern Literature, Languages and History
 
