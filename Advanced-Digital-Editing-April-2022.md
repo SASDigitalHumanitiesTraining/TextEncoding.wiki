@@ -7,7 +7,15 @@
 Fee: £150 / £50 unwaged and unfunded. (If you are a student, please confirm that you have asked your institution for funding before you request the reduced rate.)
 
 Have you taken an introduction to the Text Encoding Initiative (TEI), but are unsure of what to do next? Have you started a digital edition, but want to learn more about customisation, querying, and transforming your TEI into publishing formats? Taught by two scholars with years of practical editing experience, this advanced digital scholarly editing module can help take your digital editing further, showing through a mix of asynchronous materials and hands-on online workshops on how to implement advanced computational methods. Students will focus on XPath, XSLT, and publishing tools, the building blocks of querying and transforming TEI data.
+
 Please note: Students in this module must have a basic understanding of TEI-XML (for example, previous TEI and digital editing short courses at SAS, EpiDoc workshops, and other DH workshops).
+
+### Software 
+Please make sure you have downloaded the oXygen XML editor: https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html (you can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html). 
+
+### Course format
+This short course involves a combination of asynchronous and synchronous (live) sessions all hosted virtually. You must watch the relevant video tutorials and practice the exercises before each live session, at which we will review and answer questions, and discuss any other issues that arise. The zoom sessions will be workshops, not lectures.
+
 
 ## Schedule
 
@@ -52,7 +60,7 @@ To watch and practice before session 3:
 ## Other resources:
 
 * [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml)
-* [Elisa Beshero-Bondar 'Up Transformation' class](https://ebeshero.github.io/UpTransformation/)
+* [Elisa Beshero-Bondar 'Up Transformation' DHSI class](https://ebeshero.github.io/UpTransformation/)
 * [W3Schools on XPath](https://www.w3schools.com/xml/xpath_intro.asp)
 * [W3Schools on CSS](https://www.w3schools.com/css/)
 * [W3Schools on XSLT](https://www.w3schools.com/xml/xsl_transformation.asp)
