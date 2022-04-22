@@ -9,14 +9,40 @@ Fee: £150 / £50 unwaged and unfunded. (If you are a student, please confirm th
 Have you taken an introduction to the Text Encoding Initiative (TEI), but are unsure of what to do next? Have you started a digital edition, but want to learn more about customisation, querying, and transforming your TEI into publishing formats? Taught by two scholars with years of practical editing experience, this advanced digital scholarly editing module can help take your digital editing further, showing through a mix of asynchronous materials and hands-on online workshops on how to implement advanced computational methods. Students will focus on XPath, XSLT, and publishing tools, the building blocks of querying and transforming TEI data.
 Please note: Students in this module must have a basic understanding of TEI-XML (for example, previous TEI and digital editing short courses at SAS, EpiDoc workshops, and other DH workshops).
 
-## Provisional Schedule
+## Schedule
 
-Day 1: TEI refresher exercise. Customisation.
+### Before the workshop:
 
-Asynchronous prep: Intro to XPath video lectures
+If you need to refresh or revise your TEI / EpiDoc XML knowledge you can find tutorials and other training materials at:
+* [Introduction to TEI](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/wiki/Intro-to-TEI-Feb-2022#tutorials-and-exercises)
+* [EpiDoc training workshop](https://github.com/EpiDoc/Tutorials/wiki/London-Bologna-April-2021#video-tutorials)
 
-Day 2: XPath exercises
+Optional: tutorials on TEI schema and ODD customisation:
+* [Customisation overview](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=68aa06eb-6a9d-41c4-8ce6-abe800e07419)
+* [Roma JS demo 1](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=03ea4fda-80e7-46a2-a136-abe90111345c)
+* [Roma JS demo 2](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ac1fc1c5-88c0-4c1a-98f4-abe901155920)
+* [Roma JS 3])https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dcf186da-9aaf-4f02-a63f-abe9011a6711)
+* [Example](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6dbfd64b-8332-46ed-955b-ad2d00d4b9cb)
 
-Asynchronous prep: Intro XSLT video lectures
+### Day 1: Tuesday April 26, 2022
 
-Day 3: XSLT exercises.
+15:30–17:00 (UK time): live zoom session: introductions, discussion, exercises.
+
+To watch and practice before session 2: 
+* [What’s the difference between CSS, XPath, XSLT and XQuery?](https://youtu.be/5_Zs2MkvHd4) ([slides](https://docs.google.com/presentation/d/1lqbK5Uw85zqelxh71n_N5vGxJ5JR_1Hyue81R1Jnx88/present)) (Gabriel Bodard and Christopher Ohge) (20 min)
+* [Introduction to XPath I: What is XPath and what is good for?](https://youtu.be/4_oLT6fhHUY) ([Slides](https://docs.google.com/presentation/d/1h4W_zQnXcRU2xf55d5JnNDeLA2oAB7CMMUvHQu7zxh0/present)) (Christopher Ohge) (15 min)
+* [Introduction to XPath II: Concepts and Syntax](https://youtu.be/_xjbwehygrE) ([Slides](https://docs.google.com/presentation/d/1KgXAhpcxO_fCz1IiZrWKzrIgcmXrLQBTgmobAGFaV4k/present)) (Christopher Ohge) (20 min)
+
+### Day 2: Wednesday April 27, 2022
+
+15:30–17:00 (UK time): live zoom session: exercises and questions on XPath
+
+To watch and practice before session 3:
+* [How to run XSLT on XML in Oxygen](https://youtu.be/SXFpIH1Xt70) (Christopher Ohge and Gabriel Bodard)
+* [Rendering an edition in HTML: primer](https://youtu.be/o4sgctIi3fE) ([slides](https://docs.google.com/presentation/d/1NEJYXDDnuFagYcJ7nwpYoGQKwQ40XpQ7O08Ac7byzr4/present)) (Gabriel Bodard) (20 min)
+* XSLT 1 (tba)
+* XSLT 2 (tba)
+
+### Day 3: Friday April 29, 2022
+
+15:30–17:00 (UK time): live zoom session: exercises and questions on XSLT; feedback
