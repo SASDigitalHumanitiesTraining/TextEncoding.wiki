@@ -6,13 +6,13 @@
 
 Fee: £150 / £50 unwaged and unfunded. (If you are a student, please confirm that you have asked your institution for funding before you request the reduced rate.)
 
-Have you taken an introduction to the Text Encoding Initiative (TEI), but are unsure of what to do next? Have you started a digital edition, but want to learn more about customisation, querying, and transforming your TEI into publishing formats? Taught by two scholars with years of practical editing experience, this advanced digital scholarly editing module can help take your digital editing further, showing through a mix of asynchronous materials and hands-on online workshops on how to implement advanced computational methods. Students will focus on XPath, XSLT, and publishing tools, the building blocks of querying and transforming TEI data.
+Have you taken an introduction to the Text Encoding Initiative (TEI), but are unsure of what to do next? Have you started a digital edition, but want to learn more about customisation, querying, and transforming your TEI into publishing formats? Taught by two scholars with years of practical editing experience, this advanced digital scholarly editing module can help take your digital editing further, showing through a mix of asynchronous materials and hands-on online workshops on how to implement advanced computational methods. After a brief refresher on TEI encoding, students will focus on XPath, XSLT, and publishing tools, the building blocks of querying and transforming TEI data.
 
 Please note: Students in this module must have a basic understanding of TEI-XML (for example, previous TEI and digital editing short courses at SAS, EpiDoc workshops, and other DH workshops).
 
-### Software
+### Software
  
-Please make sure you have downloaded the oXygen XML editor: https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html (you can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html). 
+Please make sure you have downloaded the oXygen [XML editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). You can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html). 
 
 ### Course format
 
@@ -28,7 +28,7 @@ If you need to refresh or revise your TEI / EpiDoc XML knowledge you can find tu
 * [EpiDoc training workshop](https://github.com/EpiDoc/Tutorials/wiki/London-Bologna-April-2021#video-tutorials)
 * [Learn the TEI](https://tei-c.org/support/learn/)
 
-Optional: tutorials on TEI schema and ODD customisation:
+The following tutorials on TEI schema and ODD customisation are optional, but we include them because customisation is an important aspect of advanced editing, and it is a good way to get you thinking about TEI data models:
 * [Customisation overview](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=68aa06eb-6a9d-41c4-8ce6-abe800e07419)
 * [Roma JS demo 1](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=03ea4fda-80e7-46a2-a136-abe90111345c)
 * [Roma JS demo 2](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ac1fc1c5-88c0-4c1a-98f4-abe901155920)
