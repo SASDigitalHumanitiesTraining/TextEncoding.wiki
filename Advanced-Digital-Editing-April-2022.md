@@ -21,7 +21,7 @@ Optional: tutorials on TEI schema and ODD customisation:
 * [Customisation overview](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=68aa06eb-6a9d-41c4-8ce6-abe800e07419)
 * [Roma JS demo 1](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=03ea4fda-80e7-46a2-a136-abe90111345c)
 * [Roma JS demo 2](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=ac1fc1c5-88c0-4c1a-98f4-abe901155920)
-* [Roma JS 3])https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dcf186da-9aaf-4f02-a63f-abe9011a6711)
+* [Roma JS 3](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=dcf186da-9aaf-4f02-a63f-abe9011a6711)
 * [Example](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=6dbfd64b-8332-46ed-955b-ad2d00d4b9cb)
 
 ### Day 1: Tuesday April 26, 2022
