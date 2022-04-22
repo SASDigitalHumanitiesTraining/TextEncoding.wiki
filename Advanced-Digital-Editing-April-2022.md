@@ -10,10 +10,12 @@ Have you taken an introduction to the Text Encoding Initiative (TEI), but are un
 
 Please note: Students in this module must have a basic understanding of TEI-XML (for example, previous TEI and digital editing short courses at SAS, EpiDoc workshops, and other DH workshops).
 
-### Software 
+### Software
+ 
 Please make sure you have downloaded the oXygen XML editor: https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html (you can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html). 
 
 ### Course format
+
 This short course involves a combination of asynchronous and synchronous (live) sessions all hosted virtually. You must watch the relevant video tutorials and practice the exercises before each live session, at which we will review and answer questions, and discuss any other issues that arise. The zoom sessions will be workshops, not lectures.
 
 
