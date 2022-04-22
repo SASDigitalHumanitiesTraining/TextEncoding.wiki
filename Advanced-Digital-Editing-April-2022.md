@@ -51,7 +51,7 @@ To watch and practice before session 3:
 
 ## Other resources:
 
-* [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml#axes)
+* [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml)
 * [Elisa Beshero-Bondar XPath 'Up Transformation' XPath class](https://ebeshero.github.io/UpTransformation/)
 * [W3Schools on XPath](https://www.w3schools.com/xml/xpath_intro.asp)
 * [W3Schools on CSS](https://www.w3schools.com/css/)
