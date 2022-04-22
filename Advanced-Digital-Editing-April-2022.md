@@ -33,13 +33,14 @@ To watch and practice before session 2:
 * [What’s the difference between CSS, XPath, XSLT and XQuery?](https://youtu.be/5_Zs2MkvHd4) ([slides](https://docs.google.com/presentation/d/1lqbK5Uw85zqelxh71n_N5vGxJ5JR_1Hyue81R1Jnx88/present)) (Gabriel Bodard and Christopher Ohge) (20 min)
 * [Introduction to XPath I: What is XPath and what is good for?](https://youtu.be/4_oLT6fhHUY) ([Slides](https://docs.google.com/presentation/d/1h4W_zQnXcRU2xf55d5JnNDeLA2oAB7CMMUvHQu7zxh0/present)) (Christopher Ohge) (15 min)
 * [Introduction to XPath II: Concepts and Syntax](https://youtu.be/_xjbwehygrE) ([Slides](https://docs.google.com/presentation/d/1KgXAhpcxO_fCz1IiZrWKzrIgcmXrLQBTgmobAGFaV4k/present)) (Christopher Ohge) (20 min)
+* Introduction to XPath III: review and quiz (tba)
 
 ### Day 2: Wednesday April 27, 2022
 
 15:30–17:00 (UK time): live zoom session: exercises and questions on XPath
 
 To watch and practice before session 3:
-* [How to run XSLT on XML in Oxygen](https://youtu.be/SXFpIH1Xt70) (Christopher Ohge and Gabriel Bodard)
+* [How to run XSLT on XML in Oxygen](https://youtu.be/SXFpIH1Xt70) (Christopher Ohge and Gabriel Bodard) (15 min)
 * [Rendering an edition in HTML: primer](https://youtu.be/o4sgctIi3fE) ([slides](https://docs.google.com/presentation/d/1NEJYXDDnuFagYcJ7nwpYoGQKwQ40XpQ7O08Ac7byzr4/present)) (Gabriel Bodard) (20 min)
 * XSLT 1 (tba)
 * XSLT 2 (tba)
@@ -50,6 +51,8 @@ To watch and practice before session 3:
 
 ## Other resources:
 
+* [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml#axes)
+* [Elisa Beshero-Bondar XPath 'Up Transformation' XPath class](https://ebeshero.github.io/UpTransformation/)
 * [W3Schools on XPath](https://www.w3schools.com/xml/xpath_intro.asp)
 * [W3Schools on CSS](https://www.w3schools.com/css/)
 * [W3Schools on XSLT](https://www.w3schools.com/xml/xsl_transformation.asp)
