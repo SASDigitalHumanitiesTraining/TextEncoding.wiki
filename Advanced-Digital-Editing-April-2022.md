@@ -16,6 +16,7 @@ Please note: Students in this module must have a basic understanding of TEI-XML 
 If you need to refresh or revise your TEI / EpiDoc XML knowledge you can find tutorials and other training materials at:
 * [Introduction to TEI](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/wiki/Intro-to-TEI-Feb-2022#tutorials-and-exercises)
 * [EpiDoc training workshop](https://github.com/EpiDoc/Tutorials/wiki/London-Bologna-April-2021#video-tutorials)
+* [Learn the TEI](https://tei-c.org/support/learn/)
 
 Optional: tutorials on TEI schema and ODD customisation:
 * [Customisation overview](https://universityoflondon.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=68aa06eb-6a9d-41c4-8ce6-abe800e07419)
@@ -46,3 +47,9 @@ To watch and practice before session 3:
 ### Day 3: Friday April 29, 2022
 
 15:30–17:00 (UK time): live zoom session: exercises and questions on XSLT; feedback
+
+## Other resources:
+
+* [W3Schools on XPath](https://www.w3schools.com/xml/xpath_intro.asp)
+* [W3Schools on CSS](https://www.w3schools.com/css/)
+* [W3Schools on XSLT](https://www.w3schools.com/xml/xsl_transformation.asp)
