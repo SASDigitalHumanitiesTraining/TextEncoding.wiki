@@ -12,7 +12,7 @@ Please note: Students in this module must have a basic understanding of TEI-XML 
 
 ### Software
  
-Please make sure you have downloaded the oXygen [XML editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). You can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html). 
+Please make sure you have downloaded the oXygen [XML editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). You can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html. 
 
 ### Course format
 
@@ -41,8 +41,8 @@ The following tutorials on TEI schema and ODD customisation are optional, but we
 
 To watch and practice before session 2: 
 * [What’s the difference between CSS, XPath, XSLT and XQuery?](https://youtu.be/5_Zs2MkvHd4) ([slides](https://docs.google.com/presentation/d/1lqbK5Uw85zqelxh71n_N5vGxJ5JR_1Hyue81R1Jnx88/present)) (Gabriel Bodard and Christopher Ohge) (20 min)
-* [Introduction to XPath I: What is XPath and what is good for?](https://youtu.be/4_oLT6fhHUY) ([Slides](https://docs.google.com/presentation/d/1h4W_zQnXcRU2xf55d5JnNDeLA2oAB7CMMUvHQu7zxh0/present)) (Christopher Ohge) (15 min)
-* [Introduction to XPath II: Concepts and Syntax](https://youtu.be/_xjbwehygrE) ([Slides](https://docs.google.com/presentation/d/1KgXAhpcxO_fCz1IiZrWKzrIgcmXrLQBTgmobAGFaV4k/present)) (Christopher Ohge) (20 min)
+* [Introduction to XPath I: What is XPath and what is good for?](https://youtu.be/4_oLT6fhHUY) ([slides](https://docs.google.com/presentation/d/1h4W_zQnXcRU2xf55d5JnNDeLA2oAB7CMMUvHQu7zxh0/present)) (Christopher Ohge) (15 min)
+* [Introduction to XPath II: Concepts and Syntax](https://youtu.be/_xjbwehygrE) ([slides](https://docs.google.com/presentation/d/1KgXAhpcxO_fCz1IiZrWKzrIgcmXrLQBTgmobAGFaV4k/present)) (Christopher Ohge) (20 min)
 * Introduction to XPath III: review and quiz (tba)
 
 ### Day 2: Wednesday April 27, 2022
