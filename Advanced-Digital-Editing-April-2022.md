@@ -43,7 +43,7 @@ To watch and practice before session 2:
 * [What’s the difference between CSS, XPath, XSLT and XQuery?](https://youtu.be/5_Zs2MkvHd4) ([slides](https://docs.google.com/presentation/d/1lqbK5Uw85zqelxh71n_N5vGxJ5JR_1Hyue81R1Jnx88/present)) (Gabriel Bodard and Christopher Ohge) (20 min)
 * [Introduction to XPath I: What is XPath and what is good for?](https://youtu.be/4_oLT6fhHUY) ([slides](https://docs.google.com/presentation/d/1h4W_zQnXcRU2xf55d5JnNDeLA2oAB7CMMUvHQu7zxh0/present)) (Christopher Ohge) (15 min)
 * [Introduction to XPath II: Concepts and Syntax](https://youtu.be/_xjbwehygrE) ([slides](https://docs.google.com/presentation/d/1KgXAhpcxO_fCz1IiZrWKzrIgcmXrLQBTgmobAGFaV4k/present)) (Christopher Ohge) (20 min)
-[Introduction to XPath III: Axes review and quiz](https://youtu.be/VK34GCcJ0gg) ([slides](https://docs.google.com/presentation/d/1CKcX0yNKbOk1saq3BrJqCuiy_O793eXNMRPxIGwbHbg/present)) (Christopher Ohge) (23 min)
+* [Introduction to XPath III: Axes review and quiz](https://youtu.be/VK34GCcJ0gg) ([slides](https://docs.google.com/presentation/d/1CKcX0yNKbOk1saq3BrJqCuiy_O793eXNMRPxIGwbHbg/present)) (Christopher Ohge) (23 min)
 
 ### Day 2: Wednesday April 27, 2022
 
