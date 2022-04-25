@@ -53,7 +53,7 @@ To watch and practice before session 3:
 * [How to run XSLT on XML in Oxygen](https://youtu.be/SXFpIH1Xt70) (Christopher Ohge and Gabriel Bodard) (15 min)
 * [Rendering an edition in HTML: primer](https://youtu.be/o4sgctIi3fE) ([slides](https://docs.google.com/presentation/d/1NEJYXDDnuFagYcJ7nwpYoGQKwQ40XpQ7O08Ac7byzr4/present)) (Gabriel Bodard) (20 min)
 * [XSLT 1: Basics: push processing](https://youtu.be/ayhecEivVOI) ([slides](https://docs.google.com/presentation/d/1GmepHKDEKfIkF1BjjvlKTkVuQPRettj_qfC4yFogchQ/present)) (Gabriel Bodard) (35 min)
-* XSLT 2 (tba)
+[XSLT 2: Advanced features: pull processing](https://youtu.be/AsPNOMrWe8E) ([slides](https://docs.google.com/presentation/d/1HrOiJknPb-OfJd4HOwYJbme0bRW1CLi7ZK4jgRpSLg4/present)) (Gabriel Bodard) (30 min)
 * [ZIP package for XSLT exercises](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/XSLT_Exercises.zip) (download and extract to new folder)
 
 ### Day 3: Friday April 29, 2022
