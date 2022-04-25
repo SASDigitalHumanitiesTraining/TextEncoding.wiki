@@ -63,7 +63,7 @@ To watch and practice before session 3:
 ## Other resources:
 
 * [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml)
-* [Elisa Beshero-Bondar 'Up Transformation' DHSI class](https://ebeshero.github.io/UpTransformation/)
+* [Elisa Beshero-Bondar's 'Up Transformation' DHSI class](https://ebeshero.github.io/UpTransformation/)
 * [W3Schools on XPath](https://www.w3schools.com/xml/xpath_intro.asp)
 * [W3Schools on CSS](https://www.w3schools.com/css/)
 * [W3Schools on XSLT](https://www.w3schools.com/xml/xsl_transformation.asp)
