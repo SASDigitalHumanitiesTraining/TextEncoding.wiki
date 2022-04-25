@@ -4,8 +4,6 @@
 
 ## 26, 27 and 29 April 2022, 15.30–17.00 GMT
 
-Fee: £150 / £50 unwaged and unfunded. (If you are a student, please confirm that you have asked your institution for funding before you request the reduced rate.)
-
 Have you taken an introduction to the Text Encoding Initiative (TEI), but are unsure of what to do next? Have you started a digital edition, but want to learn more about customisation, querying, and transforming your TEI into publishing formats? Taught by two scholars with years of practical editing experience, this advanced digital scholarly editing module can help take your digital editing further, showing through a mix of asynchronous materials and hands-on online workshops on how to implement advanced computational methods. After a brief refresher on TEI encoding, students will focus on XPath, XSLT, and publishing tools, the building blocks of querying and transforming TEI data.
 
 Please note: Students in this module must have a basic understanding of TEI-XML (for example, previous TEI and digital editing short courses at SAS, EpiDoc workshops, and other DH workshops).
@@ -37,7 +35,7 @@ The following tutorials on TEI schema and ODD customisation are optional, but we
 
 ### Day 1: Tuesday April 26, 2022
 
-15:30–17:00 (UK time): live zoom session: introductions, discussion, exercises.
+15:30–17:00 (UK time): live zoom session: introductions, discussion, TEI refresher exercise.
 
 To watch and practice before session 2: 
 * [What’s the difference between CSS, XPath, XSLT and XQuery?](https://youtu.be/5_Zs2MkvHd4) ([slides](https://docs.google.com/presentation/d/1lqbK5Uw85zqelxh71n_N5vGxJ5JR_1Hyue81R1Jnx88/present)) (Gabriel Bodard and Christopher Ohge) (20 min)
