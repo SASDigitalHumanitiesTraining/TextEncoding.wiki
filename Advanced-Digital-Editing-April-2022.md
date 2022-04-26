@@ -13,7 +13,7 @@ Please note: Students in this module must have a basic understanding of TEI-XML 
 * Please make sure you have downloaded the oXygen [XML editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). You can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html. 
 * If you need to, please create an account on [Github](https://github.com/signup) so that you can use our [Issuetracker forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues) for questions and discussion between the live sessions.
 
-### Files for practice (download and extract to new folder)
+### Files for practice (download and extract to new folder)
 
 1. [Sample XML files](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/sample-xml.zip)
 2. [XSLT and XML bundle](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/XSLT_Exercises.zip)
