@@ -48,6 +48,12 @@ To watch and practice before session 2:
 * [Introduction to XPath II: Concepts and Syntax](https://youtu.be/_xjbwehygrE) ([slides](https://docs.google.com/presentation/d/1KgXAhpcxO_fCz1IiZrWKzrIgcmXrLQBTgmobAGFaV4k/present)) (Christopher Ohge) (20 min)
 * [Introduction to XPath III: Axes review and quiz](https://youtu.be/VK34GCcJ0gg) ([slides](https://docs.google.com/presentation/d/1CKcX0yNKbOk1saq3BrJqCuiy_O793eXNMRPxIGwbHbg/present)) (Christopher Ohge) (23 min)
 
+#### Notes from the first session
+
+Regular expressions: see the [Wikipedia entry](https://en.wikipedia.org/wiki/Regular_expression).
+
+NLP = Natural Language Processing. Melanie Walsh has a good tutorial if you’re interested in NLP at https://melaniewalsh.github.io/Intro-Cultural-Analytics/05-Text-Analysis/13-POS-Keywords.html?highlight=nlp
+
 ### Day 2: Wednesday April 27, 2022
 
 15:30–17:00 (UK time): live zoom session: exercises and questions on XPath
