@@ -50,9 +50,11 @@ To watch and practice before session 2:
 
 #### Notes from the first session
 
-Regular expressions: see the [Wikipedia entry](https://en.wikipedia.org/wiki/Regular_expression).
+* For analytic encoding, see [Chapter 17](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/AI.html) of the *TEI Guidelines*.
 
-NLP = Natural Language Processing. Melanie Walsh has a good tutorial if you’re interested in NLP at https://melaniewalsh.github.io/Intro-Cultural-Analytics/05-Text-Analysis/13-POS-Keywords.html?highlight=nlp
+* Regular expressions: see the [Wikipedia entry](https://en.wikipedia.org/wiki/Regular_expression).
+
+* NLP = Natural Language Processing. Melanie Walsh has a good tutorial if you’re interested in NLP at https://melaniewalsh.github.io/Intro-Cultural-Analytics/05-Text-Analysis/13-POS-Keywords.html?highlight=nlp
 
 ### Day 2: Wednesday April 27, 2022
 
