@@ -10,12 +10,12 @@ Please note: Students in this module must have a basic understanding of TEI-XML 
 
 ### Software
  
-Please make sure you have downloaded the oXygen [XML editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). You can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html. 
+* Please make sure you have downloaded the oXygen [XML editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html). You can sign up for a 30-day free trial at https://www.oxygenxml.com/xml_editor/register.html. 
+* If you need to, please create an account on [Github](https://github.com/signup) so that you can use our [Issuetracker forum](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/issues) for questions and discussion between the live sessions.
 
 ### Course format
 
 This short course involves a combination of asynchronous and synchronous (live) sessions all hosted virtually. You must watch the relevant video tutorials and practice the exercises before each live session, at which we will review and answer questions, and discuss any other issues that arise. The zoom sessions will be workshops, not lectures.
-
 
 ## Schedule
 
