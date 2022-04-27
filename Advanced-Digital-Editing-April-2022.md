@@ -67,7 +67,7 @@ To watch and practice before session 3:
 * [XSLT 2: Advanced features: pull processing](https://youtu.be/AsPNOMrWe8E) ([slides](https://docs.google.com/presentation/d/1HrOiJknPb-OfJd4HOwYJbme0bRW1CLi7ZK4jgRpSLg4/present)) (Gabriel Bodard) (30 min)
 * [ZIP package for XSLT exercises](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/XSLT_Exercises.zip) (download and extract to new folder)
 
-**Exercises Part I:**
+#### Exercises Part I:
 
 (Use the bad-hamlet.xml file)
 
@@ -87,7 +87,7 @@ To watch and practice before session 3:
 - Find all speech elements by Hamlet and Ophelia
 - Find the last line of each speech by Ophelia
 
-**Exercises Part II:**
+#### Exercises Part II:
 
 4. Functions
 - Write a function to count speakers
