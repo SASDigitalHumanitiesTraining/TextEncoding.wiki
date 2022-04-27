@@ -67,6 +67,24 @@ To watch and practice before session 3:
 * [XSLT 2: Advanced features: pull processing](https://youtu.be/AsPNOMrWe8E) ([slides](https://docs.google.com/presentation/d/1HrOiJknPb-OfJd4HOwYJbme0bRW1CLi7ZK4jgRpSLg4/present)) (Gabriel Bodard) (30 min)
 * [ZIP package for XSLT exercises](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/XSLT_Exercises.zip) (download and extract to new folder)
 
+**Exercises Part I: **
+
+1. Path expressions
+- Write an absolute path that finds all line elements
+- Write an absolute path that finds all role attribute values in the cast list
+- Write a relative path that finds all speaker elements
+- Write an relative path that finds all who attributes
+
+2. Axis expressions
+- Write an axis expression that finds all sibling elements of second-level divs
+- Write an axis expression that finds all parent nodes of stage elements
+- Write an axis expression that finds all speeches that come before or after a Hamlet speech.
+
+3. Predicates
+- Find all speech elements for all speakers except Hamlet
+- Find all speech elements by Hamlet and Ophelia
+- Find the last line of each speech by Ophelia
+
 ### Day 3: Friday April 29, 2022
 
 15:30–17:00 (UK time): live zoom session: exercises and questions on XSLT; feedback
