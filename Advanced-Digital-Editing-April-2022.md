@@ -75,7 +75,7 @@ To watch and practice before session 3:
 - Write an absolute path that finds all line elements
 - Write an absolute path that finds all role attribute values in the cast list
 - Write a relative path that finds all speaker elements
-- Write an relative path that finds all who attributes
+- Write a relative path that finds all who attributes
 
 2. Axis expressions
 - Write an axis expression that finds all sibling elements of second-level divs
