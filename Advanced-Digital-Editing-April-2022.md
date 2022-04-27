@@ -94,7 +94,7 @@ To watch and practice before session 2:
 #### Bonus exercises: XPath Builder
 
 - Use the previous expression to build a list of distinct values of each speaker separated by commas
-- Write an XPath expression to list an alphabetised list of words spoken by Ophelia that came after ‘I’.
+- Write an XPath expression to generate an alphabetised list of words spoken by Ophelia that came after ‘I’.
 
 #### To watch and practice before session 3:
 
