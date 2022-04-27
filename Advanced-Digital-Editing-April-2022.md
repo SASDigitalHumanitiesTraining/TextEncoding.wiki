@@ -98,6 +98,11 @@ To watch and practice before session 3:
 - Calculate the average character count of Hamlet’s speeches.
 - List the distinct values of each speaker (i.e. list of characters) in Act 1
 
+#### Bonus exercises: XPath Builder
+
+- Use the previous expression to build a list of distinct values of each speaker separated by commas
+- Write an XPath expression to list an alphabetised list of words spoken by Ophelia that came after ‘I’.
+
 ### Day 3: Friday April 29, 2022
 
 15:30–17:00 (UK time): live zoom session: exercises and questions on XSLT; feedback
