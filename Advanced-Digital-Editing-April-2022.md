@@ -67,7 +67,7 @@ To watch and practice before session 3:
 * [XSLT 2: Advanced features: pull processing](https://youtu.be/AsPNOMrWe8E) ([slides](https://docs.google.com/presentation/d/1HrOiJknPb-OfJd4HOwYJbme0bRW1CLi7ZK4jgRpSLg4/present)) (Gabriel Bodard) (30 min)
 * [ZIP package for XSLT exercises](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/XSLT_Exercises.zip) (download and extract to new folder)
 
-**Exercises Part I: **
+**Exercises Part I:**
 
 1. Path expressions
 - Write an absolute path that finds all line elements
