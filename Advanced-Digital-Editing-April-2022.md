@@ -108,6 +108,23 @@ To watch and practice before session 2:
 
 15:30–17:00 (UK time): live zoom session: exercises and questions on XSLT; feedback
 
+#### XSLT exercise 1: “Push!”
+
+* Take the file `Dawn-1-1-1.xml` from `/xml` directory
+* Take the stylesheet transformer.xsl from /xslt directory
+* Create a new Oxygen transformation scenario to apply the stylesheet to the xml file
+   * What do you see? Why?
+   * What would you like to see?
+   * What templates do you need to add to get there?
+
+#### XSLT exercise 1: “Pull!”
+* Take the xml file `bad-hamlet.xml` from the `/xml` directory
+* Starting from the transformer.xsl and cruncher.xsl stylesheets, which we used on the Dawn file, create a new stylesheet to look for-each `<castItem>`
+* Create a list of all the lines spoken by each cast member
+   * Can you find unique lines?
+   * Can you sort lines alphabetically?
+   * Can you think of anything else useful to do with them?
+
 ## Other resources:
 
 * [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml)
