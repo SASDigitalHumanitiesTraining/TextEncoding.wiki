@@ -67,7 +67,9 @@ To watch and practice before session 3:
 * [XSLT 2: Advanced features: pull processing](https://youtu.be/AsPNOMrWe8E) ([slides](https://docs.google.com/presentation/d/1HrOiJknPb-OfJd4HOwYJbme0bRW1CLi7ZK4jgRpSLg4/present)) (Gabriel Bodard) (30 min)
 * [ZIP package for XSLT exercises](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/raw/master/XSLT_Exercises.zip) (download and extract to new folder)
 
-#### Exercises Part I:
+**Exercises Part I:**
+
+(Use the bad-hamlet.xml file)
 
 1. Path expressions
 - Write an absolute path that finds all line elements
@@ -84,6 +86,17 @@ To watch and practice before session 3:
 - Find all speech elements for all speakers except Hamlet
 - Find all speech elements by Hamlet and Ophelia
 - Find the last line of each speech by Ophelia
+
+**Exercises Part II:**
+
+4. Functions
+- Write a function to count speakers
+- Write a function to list only the distinct speakers (so a list of the speakers)
+- Write a function to return all lines in speeches that contain the string ‘Hamlet’ (except speaker elements)
+- Find the string length of each of Hamlet’s speeches.
+- Write a function to return all first lines of speeches greater than 100 characters
+- Calculate the average character count of Hamlet’s speeches.
+- List the distinct values of each speaker (i.e. list of characters) in Act 1
 
 ### Day 3: Friday April 29, 2022
 
