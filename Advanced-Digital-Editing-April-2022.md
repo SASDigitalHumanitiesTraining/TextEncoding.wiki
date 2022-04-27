@@ -65,7 +65,7 @@ To watch and practice before session 2:
 (Use the bad-hamlet.xml file)
 
 1. Path expressions
-- Write an absolute path that finds all line elements
+- Write an absolute path that finds all speech elements
 - Write an absolute path that finds all role attribute values in the cast list
 - Write a relative path that finds all speaker elements
 - Write a relative path that finds all who attributes
