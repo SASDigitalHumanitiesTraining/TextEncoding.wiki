@@ -103,7 +103,7 @@ To watch and practice before session 2:
 
 #### Exercise answers
 
-Find the answers to the XPath exercises here (tba).
+Find the answers to the XPath exercises [here](https://github.com/SASDigitalHumanitiesTraining/TextEncoding/blob/master/xpath-exercise-answers.md).
 
 #### To watch and practice before session 3:
 
