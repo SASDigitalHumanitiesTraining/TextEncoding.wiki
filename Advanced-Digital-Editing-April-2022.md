@@ -62,6 +62,11 @@ To watch and practice before session 2:
 
 #### Exercises Part I:
 
+**Aims of XPath Exercise**
+- Gain familiarity with traversing and searching your XML tree	
+- Understand the basic syntax for XPath functions	
+- Understand how to generate statistics about your document using XPath
+
 (Use the bad-hamlet.xml file)
 
 1. Path expressions
@@ -95,6 +100,10 @@ To watch and practice before session 2:
 
 - Use the previous expression to build a list of distinct values of each speaker separated by commas
 - Write an XPath expression to generate an alphabetised list of words spoken by Ophelia that came after ‘I’.
+
+#### Exercise answers
+
+Find the answers to the XPath exercises here (tba).
 
 #### To watch and practice before session 3:
 
