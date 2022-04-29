@@ -134,6 +134,11 @@ Find the answers to the XPath exercises [here](https://github.com/SASDigitalHuma
    * Can you sort lines alphabetically?
    * Can you think of anything else useful to do with them?
 
+#### Example solutions for exercises:
+* [Exercise 1 (version 1)](https://github.com/cmohge1/lrbs-digital-editing-advanced-2019/raw/gh-pages/transformer-spoiler.xsl)
+* [Exercise 1 (version 2)](https://github.com/cmohge1/lrbs-digital-editing-advanced-2019/raw/gh-pages/text-conv.xsl)
+* [Exercise 2](https://github.com/cmohge1/lrbs-digital-editing-advanced-2019/raw/gh-pages/exercise2-spoiler.xsl)
+
 ## Other resources:
 
 * [David Birnbaum's XPath intro](http://dh.obdurodon.org/introduction-xpath.xhtml)
