@@ -126,7 +126,7 @@ Find the answers to the XPath exercises [here](https://github.com/SASDigitalHuma
    * What would you like to see?
    * What templates do you need to add to get there?
 
-#### XSLT exercise 1: “Pull!”
+#### XSLT exercise 2: “Pull!”
 * Take the xml file `bad-hamlet.xml` from the `/xml` directory
 * Starting from the transformer.xsl and cruncher.xsl stylesheets, which we used on the Dawn file, create a new stylesheet to look for-each `<castItem>`
 * Create a list of all the lines spoken by each cast member
